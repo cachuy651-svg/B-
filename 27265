@@ -1,0 +1,2628 @@
+local _0x9B36 = game:GetService(string.char(80,108,97,121,101,114,115))
+local _0x0EB9 = game:GetService(string.char(82,117,110,83,101,114,118,105,99,101))
+local _0x830B = game:GetService(string.char(85,115,101,114,73,110,112,117,116,83,101,114,118,105,99,101))
+local _0x2F80 = game:GetService(string.char(86,105,114,116,117,97,108,73,110,112,117,116,77,97,110,97,103,101,114))
+local _0xC4CF = game:GetService(string.char(84,119,101,101,110,83,101,114,118,105,99,101))
+local _0x1B44 = game:GetService(string.char(71,117,105,83,101,114,118,105,99,101))
+local _0x434A = game:GetService(string.char(76,105,103,104,116,105,110,103))
+local _0x960A = game:GetService(string.char(82,101,112,108,105,99,97,116,101,100,83,116,111,114,97,103,101))
+local _0x80CC = game:GetService(string.char(72,116,116,112,83,101,114,118,105,99,101))
+local _0x2C73 = _0x9B36.LocalPlayer
+local _0xD050 = _0x2C73:WaitForChild(string.char(80,108,97,121,101,114,71,117,105))
+local _0x5123 = workspace.CurrentCamera
+local _0xF438 =string.char(53,97,51,98,55,98,55,100,45,102,100,102,102,45,52,50,52,98,45,56,99,98,102,45,52,102,99,51,55,57,101,48,56,49,97,56)local _0xB278 =string.char(104,116,116,112,115,58,47,47,108,105,110,107,52,115,117,98,46,99,111,109,47,104,116,116,112,115,45,110,104,119,117,50,45,101,100,103,101,111,110,101,45,100,101,118)pcall(function()
+if setfpscap then setfpscap(240)
+elseif set_fps_cap then set_fps_cap(240) end
+end)
+local function _0x0C42()
+if _0x830B.TouchEnabled and not _0x830B.KeyboardEnabled then
+local _0x2F59 =""pcall(function() _0x2F59 = string.lower(tostring(_0x830B:GetPlatform().Name)) end)
+if string.find(_0x2F59,string.char(105,111,115), 1, true) then returnstring.char(105,79,83,32,226,128,162,32,82,97,121,102,105,100,101,108)end
+returnstring.char(65,110,100,114,111,105,100,32,226,128,162,32,82,97,121,102,105,100,101,108)end
+returnstring.char(80,67,32,226,128,162,32,82,97,121,102,105,100,101,108)end
+local _0xF6C8 = _0x0C42()
+local _0x109F = {string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,50,57),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,50,57),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,51),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,51),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,52),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,52),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,53),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,53),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,54),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,54),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,55),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,55),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,55,85,112,100),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,55,85,112,100),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,55,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,55,77,97,120),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,56,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,56,77,97,120),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,51,57,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,51,57,77,97,120),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,52,48,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,48,77,97,120),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,52,49,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,49,77,97,120),string.char(80,104,117,121,72,117,98,71,108,97,115,115,86,52,50,77,97,120),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,50,77,97,120),string.char(80,104,117,121,72,117,98,82,97,121,102,105,100,101,108,86,52,51),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,51),string.char(80,104,117,121,72,117,98,82,97,121,102,105,100,101,108,86,52,51,95,49),string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,51,95,49),string.char(80,104,117,121,72,117,98,57,57,68,101,109,86,51,55),string.char(80,104,117,121,72,117,98,57,57,68,101,109,86,51,55,85,112,100)}
+local function _0x2D55()
+for _0xFE8A, name in ipairs(_0x109F) do
+local _0x3B5C = _0xD050:FindFirstChild(name)
+if _0x3B5C then pcall(function() _0x3B5C:Destroy() end) end
+end
+end
+_0x2D55()
+local _0x2898 = Instance.new(string.char(83,99,114,101,101,110,71,117,105))
+_0x2898.Name =string.char(80,104,117,121,72,117,98,82,97,121,102,105,100,101,108,86,52,51,95,49)_0x2898.ResetOnSpawn = false
+_0x2898.IgnoreGuiInset = true
+_0x2898.DisplayOrder = 999
+_0x2898.Parent = _0xD050
+local _0x0401 = Instance.new(string.char(83,99,114,101,101,110,71,117,105))
+_0x0401.Name =string.char(80,104,117,121,69,83,80,79,118,101,114,108,97,121,86,52,51,95,49)_0x0401.ResetOnSpawn = false
+_0x0401.IgnoreGuiInset = true
+_0x0401.DisplayOrder = 950
+_0x0401.Parent = _0xD050
+local _0x75DA = {}
+local function _0x575A(inst, cornerRadius, bgAlpha, strokeColor, strokeAlpha, animatedAccent)
+pcall(function()
+if cornerRadius then
+local _0x55CE = Instance.new(string.char(85,73,67,111,114,110,101,114))
+_0x55CE.CornerRadius = UDim.new(0, cornerRadius)
+_0x55CE.Parent = inst
+end
+if bgAlpha ~= nil then inst.BackgroundTransparency = bgAlpha end
+if strokeColor then
+local _0x4545 = Instance.new(string.char(85,73,83,116,114,111,107,101))
+_0x4545.Color = strokeColor
+_0x4545.Thickness = animatedAccent and 1.6 or 1.25
+_0x4545.Transparency = strokeAlpha or 0.35
+_0x4545.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+_0x4545.Parent = inst
+if animatedAccent then
+local _0x975D = Instance.new(string.char(85,73,71,114,97,100,105,101,110,116))
+_0x975D.Color = ColorSequence.new({
+ColorSequenceKeypoint.new(0, Color3.fromRGB(34, 211, 238)),
+ColorSequenceKeypoint.new(0.5, Color3.fromRGB(168, 85, 247)),
+ColorSequenceKeypoint.new(1, Color3.fromRGB(250, 204, 21))
+})
+_0x975D.Parent = _0x4545
+table.insert(_0x75DA, _0x975D)
+end
+end
+end)
+end
+local function _0x17CA(frame, _0x5BFD)
+_0x5BFD = _0x5BFD or frame
+local _0x02D8, _0xE051, _0x11FC, _0x8220
+_0x5BFD.InputBegan:Connect(function(input)
+if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+_0x02D8 = true
+_0x11FC = input.Position
+_0x8220 = frame.Position
+input.Changed:Connect(function()
+if input.UserInputState == Enum.UserInputState.End then _0x02D8 = false end
+end)
+end
+end)
+_0x5BFD.InputChanged:Connect(function(input)
+if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+_0xE051 = input
+end
+end)
+_0x830B.InputChanged:Connect(function(input)
+if input == _0xE051 and _0x02D8 then
+local _0x353F = input.Position - _0x11FC
+frame.Position = UDim2.new(_0x8220.X.Scale, _0x8220.X.Offset + _0x353F.X, _0x8220.Y.Scale, _0x8220.Y.Offset + _0x353F.Y)
+end
+end)
+end
+local function _0x96FB()
+local _0xDE6A = os.date(string.char(33,42,116))
+local _0xFF41 = string.format(string.char(80,104,117,121,45,37,48,52,100,37,48,50,100,37,48,50,100), _0xDE6A.year, _0xDE6A.month, _0xDE6A.day)
+return {
+[_0xF438] = true,
+[string.lower(_0xF438)] = true,
+[string.char(80,104,117,121,118,49)] = true,
+[_0xFF41] = true,
+}
+end
+local function _0xBAB0(_0xE69A)
+pcall(function() if setclipboard then setclipboard(_0xE69A) end end)
+pcall(function() if toclipboard then toclipboard(_0xE69A) end end)
+end
+local function _0xE6AA()
+_0xBAB0(_0xB278)
+pcall(function() if _0x1B44 and _0x1B44.OpenBrowserWindow then _0x1B44:OpenBrowserWindow(_0xB278) end end)
+endlocal _0xED0A = Instance.new(string.char(70,114,97,109,101))
+_0xED0A.Size = UDim2.new(0, 540, 0, 290)
+_0xED0A.Position = UDim2.new(0.5, -270, 0.5, -145)
+_0xED0A.BackgroundColor3 = Color3.fromRGB(11, 14, 24)
+_0xED0A.BorderSizePixel = 0
+_0xED0A.Visible = true
+_0xED0A.ZIndex = 180
+_0xED0A.Parent = _0x2898
+_0x575A(_0xED0A, 18, 0.14, Color3.fromRGB(168, 85, 247), 0.15, true)
+_0x17CA(_0xED0A)
+local _0x3051 = Instance.new(string.char(70,114,97,109,101))
+_0x3051.Size = UDim2.new(1, -20, 0, 42)
+_0x3051.Position = UDim2.new(0, 10, 0, 10)
+_0x3051.BackgroundColor3 = Color3.fromRGB(20, 24, 42)
+_0x3051.BorderSizePixel = 0
+_0x3051.ZIndex = 181
+_0x3051.Parent = _0xED0A
+_0x575A(_0x3051, 12, 0.25, Color3.fromRGB(34, 211, 238), 0.55, false)
+local _0xFD8F = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xFD8F.Size = UDim2.new(1, -20, 1, 0)
+_0xFD8F.Position = UDim2.new(0, 12, 0, 0)
+_0xFD8F.BackgroundTransparency = 1
+_0xFD8F.Text =string.char(239,191,189,239,191,189,32,80,72,85,89,32,72,85,66,32,86,52,51,46,49,32,82,65,89,70,73,68,69,76,32,32,226,128,162,32,32,75,69,89,32,65,67,67,69,83,83,32,40).. _0xF6C8 ..string.char(41)_0xFD8F.TextColor3 = Color3.fromRGB(248, 250, 252)
+_0xFD8F.Font = Enum.Font.GothamBlack
+_0xFD8F.TextSize = 13
+_0xFD8F.TextXAlignment = Enum.TextXAlignment.Left
+_0xFD8F.ZIndex = 182
+_0xFD8F.Parent = _0x3051
+local _0xFF34 = Instance.new(string.char(84,101,120,116,66,111,120))
+_0xFF34.Size = UDim2.new(1, -136, 0, 42)
+_0xFF34.Position = UDim2.new(0, 18, 0, 72)
+_0xFF34.BackgroundColor3 = Color3.fromRGB(16, 20, 36)
+_0xFF34.BorderSizePixel = 0
+_0xFF34.Text = _0xF438
+_0xFF34.PlaceholderText =string.char(78,104,225,186,173,112,32,65,80,73,32,75,101,121,32,104,111,225,186,183,99,32,75,101,121,46,46,46)_0xFF34.PlaceholderColor3 = Color3.fromRGB(113, 128, 150)
+_0xFF34.TextColor3 = Color3.fromRGB(103, 232, 249)
+_0xFF34.ClearTextOnFocus = false
+_0xFF34.Font = Enum.Font.Code
+_0xFF34.TextSize = 12
+_0xFF34.ZIndex = 184
+_0xFF34.Parent = _0xED0A
+_0x575A(_0xFF34, 10, 0.18, Color3.fromRGB(168, 85, 247), 0.35, false)
+local _0x0914 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x0914.Size = UDim2.new(0, 96, 0, 42)
+_0x0914.Position = UDim2.new(1, -114, 0, 72)
+_0x0914.BackgroundColor3 = Color3.fromRGB(59, 28, 104)
+_0x0914.Text =string.char(71,101,116,32,75,101,121)_0x0914.TextColor3 = Color3.fromRGB(233, 213, 255)
+_0x0914.Font = Enum.Font.GothamBold
+_0x0914.TextSize = 12
+_0x0914.ZIndex = 184
+_0x0914.Parent = _0xED0A
+_0x575A(_0x0914, 10, 0.15, Color3.fromRGB(192, 132, 252), 0.35, false)
+local _0x134D = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x134D.Size = UDim2.new(1, -36, 0, 34)
+_0x134D.Position = UDim2.new(0, 18, 0, 128)
+_0x134D.BackgroundTransparency = 1
+_0x134D.Text =string.char(65,80,73,32,75,101,121,32,196,145,195,163,32,196,145,105,225,187,129,110,32,115,225,186,181,110,32,226,128,162,32,78,104,225,186,165,110,32,67,72,69,67,75,32,75,69,89,32,196,145,225,187,131,32,109,225,187,159,32,82,97,121,102,105,100,101,108,32,72,117,98)_0x134D.TextColor3 = Color3.fromRGB(192, 132, 252)
+_0x134D.Font = Enum.Font.GothamSemibold
+_0x134D.TextSize = 12
+_0x134D.ZIndex = 183
+_0x134D.Parent = _0xED0A
+local _0x30D8 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x30D8.Size = UDim2.new(0, 140, 0, 44)
+_0x30D8.Position = UDim2.new(0.5, -172, 0, 184)
+_0x30D8.BackgroundColor3 = Color3.fromRGB(23, 37, 64)
+_0x30D8.Text =string.char(67,111,112,121,32,65,80,73,32,75,101,121)_0x30D8.TextColor3 = Color3.fromRGB(125, 211, 252)
+_0x30D8.Font = Enum.Font.GothamBold
+_0x30D8.TextSize = 12
+_0x30D8.ZIndex = 184
+_0x30D8.Parent = _0xED0A
+_0x575A(_0x30D8, 11, 0.18, Color3.fromRGB(56, 189, 248), 0.35, false)
+local _0x1589 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x1589.Size = UDim2.new(0, 176, 0, 44)
+_0x1589.Position = UDim2.new(0.5, -22, 0, 184)
+_0x1589.BackgroundColor3 = Color3.fromRGB(124, 58, 237)
+_0x1589.Text =string.char(67,72,69,67,75,32,75,69,89)_0x1589.TextColor3 = Color3.fromRGB(255, 255, 255)
+_0x1589.Font = Enum.Font.GothamBlack
+_0x1589.TextSize = 13
+_0x1589.ZIndex = 184
+_0x1589.Parent = _0xED0A
+_0x575A(_0x1589, 11, 0.08, Color3.fromRGB(250, 204, 21), 0.25, true)
+_0x30D8.MouseButton1Click:Connect(function()
+_0xBAB0(_0xF438)
+_0x134D.Text =string.char(196,144,195,163,32,115,97,111,32,99,104,195,169,112,32,65,80,73,32,75,101,121,58,32).. _0xF438
+_0x134D.TextColor3 = Color3.fromRGB(52, 211, 153)
+end)local function _0xC05D(name, label, yScale, txtCol, _0xB7C6)
+local _0x6B9D = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x6B9D.Name = name
+_0x6B9D.Size = UDim2.new(0, 56, 0, 44)
+_0x6B9D.Position = UDim2.new(0, 14, yScale, 0)
+_0x6B9D.BackgroundColor3 = _0xB7C6
+_0x6B9D.Text = label
+_0x6B9D.TextColor3 = txtCol
+_0x6B9D.Font = Enum.Font.GothamBold
+_0x6B9D.TextSize = 10
+_0x6B9D.TextWrapped = true
+_0x6B9D.Visible = false
+_0x6B9D.ZIndex = 120
+_0x6B9D.Parent = _0x2898
+_0x575A(_0x6B9D, 14, 0.22, txtCol, 0.3, false)
+_0x17CA(_0x6B9D)
+return _0x6B9D
+end
+local _0xE499 = _0xC05D(string.char(80,104,117,121,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,82,65,89), 0.06, Color3.fromRGB(250, 204, 21), Color3.fromRGB(20, 16, 38))
+local _0x0DCE = _0xC05D(string.char(65,117,116,111,80,108,97,121,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,65,117,116,111,80,108,97,121), 0.14, Color3.fromRGB(74, 222, 128), Color3.fromRGB(14, 42, 32))
+local _0x846D = _0xC05D(string.char(84,101,108,101,71,111,106,111,70,108,111,97,116,66,116,110),string.char(226,154,161,10,84,101,108,101,75,105,108,108), 0.22, Color3.fromRGB(56, 239, 255), Color3.fromRGB(16, 34, 58))
+local _0xED56 = _0xC05D(string.char(66,114,105,110,103,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,71,225,187,153,112,32,91,56,93), 0.30, Color3.fromRGB(232, 121, 249), Color3.fromRGB(44, 18, 56))
+local _0x1E42 = _0xC05D(string.char(71,111,106,111,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,71,111,106,111), 0.38, Color3.fromRGB(125, 211, 252), Color3.fromRGB(22, 28, 48))
+local _0x4D1D = _0xC05D(string.char(75,105,108,108,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,75,105,108,108,32,89), 0.46, Color3.fromRGB(251, 113, 133), Color3.fromRGB(48, 18, 34))
+local _0xBAC6 = _0xC05D(string.char(75,105,108,108,65,108,108,83,114,118,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,75,105,108,108,32,65,108,108,32,78), 0.54, Color3.fromRGB(250, 204, 21), Color3.fromRGB(54, 30, 18))
+local _0x0688 = _0xC05D(string.char(83,110,105,112,101,114,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,83,195,186,110,103,32,84,225,187,137,97), 0.62, Color3.fromRGB(52, 211, 153), Color3.fromRGB(16, 44, 40))
+local _0x91FA = _0xC05D(string.char(72,101,97,108,70,108,111,97,116,66,116,110),string.char(239,191,189,239,191,189,10,72,225,187,147,105,32,77,195,161,117), 0.70, Color3.fromRGB(134, 239, 172), Color3.fromRGB(18, 42, 32))
+local _0x6120 = {_0x0DCE, _0x846D, _0xED56, _0x1E42, _0x4D1D, _0xBAC6, _0x0688, _0x91FA}
+local _0x4BFD = Instance.new(string.char(70,114,97,109,101))
+_0x4BFD.Size = UDim2.new(0, 560, 0, 388)
+_0x4BFD.Position = UDim2.new(0.5, -280, 0.5, -194)
+_0x4BFD.BackgroundColor3 = Color3.fromRGB(11, 14, 24)
+_0x4BFD.BorderSizePixel = 0
+_0x4BFD.Visible = false
+_0x4BFD.ZIndex = 60
+_0x4BFD.Parent = _0x2898
+_0x575A(_0x4BFD, 18, 0.18, Color3.fromRGB(168, 85, 247), 0.15, true)
+local _0x6B16 = Instance.new(string.char(70,114,97,109,101))
+_0x6B16.Size = UDim2.new(1, -12, 0, 40)
+_0x6B16.Position = UDim2.new(0, 6, 0, 6)
+_0x6B16.BackgroundColor3 = Color3.fromRGB(20, 24, 42)
+_0x6B16.BorderSizePixel = 0
+_0x6B16.ZIndex = 64
+_0x6B16.Parent = _0x4BFD
+_0x575A(_0x6B16, 13, 0.24, Color3.fromRGB(34, 211, 238), 0.5, false)
+_0x17CA(_0x4BFD, _0x6B16)
+local _0x4161 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x4161.Size = UDim2.new(0.86, 0, 1, 0)
+_0x4161.Position = UDim2.new(0, 14, 0, 0)
+_0x4161.BackgroundTransparency = 1
+_0x4161.Text =string.char(239,191,189,239,191,189,32,80,72,85,89,32,72,85,66,32,86,52,51,46,49,32,82,65,89,70,73,68,69,76,32,32,226,128,162,32,32).. _0xF6C8
+_0x4161.TextColor3 = Color3.fromRGB(248, 250, 252)
+_0x4161.Font = Enum.Font.GothamBlack
+_0x4161.TextSize = 12
+_0x4161.TextXAlignment = Enum.TextXAlignment.Left
+_0x4161.ZIndex = 65
+_0x4161.Parent = _0x6B16
+local _0x26C4 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x26C4.Size = UDim2.new(0, 30, 0, 26)
+_0x26C4.Position = UDim2.new(1, -38, 0.5, -13)
+_0x26C4.BackgroundColor3 = Color3.fromRGB(190, 45, 75)
+_0x26C4.Text =string.char(88)_0x26C4.TextColor3 = Color3.fromRGB(255, 255, 255)
+_0x26C4.Font = Enum.Font.GothamBold
+_0x26C4.TextSize = 13
+_0x26C4.ZIndex = 70
+_0x26C4.Parent = _0x6B16
+_0x575A(_0x26C4, 8, 0.15, Color3.fromRGB(251, 113, 133), 0.35, false)
+local _0xF013 = false
+local _0xE4B1 = false
+_0xE499.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then _0x4BFD.Visible = not _0x4BFD.Visible end
+end)
+_0x26C4.MouseButton1Click:Connect(function() _0x4BFD.Visible = false end)
+local _0x324B = Instance.new(string.char(70,114,97,109,101))
+_0x324B.Size = UDim2.new(0, 142, 1, -58)
+_0x324B.Position = UDim2.new(0, 10, 0, 50)
+_0x324B.BackgroundColor3 = Color3.fromRGB(16, 20, 36)
+_0x324B.BorderSizePixel = 0
+_0x324B.ZIndex = 64
+_0x324B.Parent = _0x4BFD
+_0x575A(_0x324B, 14, 0.25, Color3.fromRGB(168, 85, 247), 0.42, false)
+local _0x9DBD = Instance.new(string.char(85,73,76,105,115,116,76,97,121,111,117,116), _0x324B)
+_0x9DBD.Padding = UDim.new(0, 7)
+_0x9DBD.HorizontalAlignment = Enum.HorizontalAlignment.Center
+pcall(function() Instance.new(string.char(85,73,80,97,100,100,105,110,103), _0x324B).PaddingTop = UDim.new(0, 8) end)
+local _0x03CB = Instance.new(string.char(70,114,97,109,101))
+_0x03CB.Size = UDim2.new(1, -168, 1, -58)
+_0x03CB.Position = UDim2.new(0, 158, 0, 50)
+_0x03CB.BackgroundTransparency = 1
+_0x03CB.ZIndex = 64
+_0x03CB.Parent = _0x4BFDlocal _0x3FD2 = {}
+local _0x4259 = true
+local function _0x11B0(Name)
+local _0x60F2 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x60F2.Size = UDim2.new(0.92, 0, 0, 34)
+_0x60F2.BackgroundColor3 = _0x4259 and Color3.fromRGB(124, 58, 237) or Color3.fromRGB(24, 30, 50)
+_0x60F2.Text = Name
+_0x60F2.TextColor3 = _0x4259 and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(203, 213, 225)
+_0x60F2.Font = Enum.Font.GothamBold
+_0x60F2.TextSize = 11
+_0x60F2.ZIndex = 68
+_0x60F2.Parent = _0x324B
+_0x575A(_0x60F2, 9, _0x4259 and 0.12 or 0.3, _0x4259 and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(56, 189, 248), 0.45, false)
+local _0x4789 = Instance.new(string.char(83,99,114,111,108,108,105,110,103,70,114,97,109,101))
+_0x4789.ScrollBarThickness = 4
+_0x4789.ScrollBarImageColor3 = Color3.fromRGB(168, 85, 247)
+_0x4789.AutomaticCanvasSize = Enum.AutomaticSize.Y
+_0x4789.CanvasSize = UDim2.new(0, 0, 0, 0)
+_0x4789.Size = UDim2.new(1, 0, 1, 0)
+_0x4789.BackgroundTransparency = 1
+_0x4789.BorderSizePixel = 0
+_0x4789.Visible = _0x4259
+_0x4789.ZIndex = 65
+_0x4789.Parent = _0x03CB
+local _0x53A9 = Instance.new(string.char(85,73,76,105,115,116,76,97,121,111,117,116), _0x4789)
+_0x53A9.Padding = UDim.new(0, 7)
+_0x53A9.SortOrder = Enum.SortOrder.LayoutOrder
+table.insert(_0x3FD2, {_0x6707 = _0x60F2, _0x4789 = _0x4789})
+_0x4259 = false
+_0x60F2.MouseButton1Click:Connect(function()
+for _0xFE8A, item in ipairs(_0x3FD2) do
+item.Page.Visible = false
+item.Btn.BackgroundColor3 = Color3.fromRGB(24, 30, 50)
+item.Btn.BackgroundTransparency = 0.3
+item.Btn.TextColor3 = Color3.fromRGB(203, 213, 225)
+end
+_0x4789.Visible = true
+_0x60F2.BackgroundColor3 = Color3.fromRGB(124, 58, 237)
+_0x60F2.BackgroundTransparency = 0.12
+_0x60F2.TextColor3 = Color3.fromRGB(255, 255, 255)
+end)
+return _0x4789
+end
+local function _0x9883(_0x4789, Text, BadgeText, Callback)
+local _0x6707 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x6707.Size = UDim2.new(1, -4, 0, 38)
+_0x6707.BackgroundColor3 = Color3.fromRGB(20, 25, 44)
+_0x6707.BorderSizePixel = 0
+_0x6707.Text =string.char(32,32,32).. Text
+_0x6707.TextColor3 = Color3.fromRGB(248, 250, 252)
+_0x6707.Font = Enum.Font.GothamSemibold
+_0x6707.TextSize = 12
+_0x6707.TextXAlignment = Enum.TextXAlignment.Left
+_0x6707.ZIndex = 68
+_0x6707.Parent = _0x4789
+_0x575A(_0x6707, 10, 0.24, Color3.fromRGB(168, 85, 247), 0.45, false)
+local _0x6B7F = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x6B7F.Size = UDim2.new(0, 82, 0, 22)
+_0x6B7F.Position = UDim2.new(1, -90, 0.5, -11)
+_0x6B7F.BackgroundColor3 = Color3.fromRGB(36, 20, 68)
+_0x6B7F.Text = BadgeText orstring.char(67,72,225,186,160,89)_0x6B7F.TextColor3 = Color3.fromRGB(250, 204, 21)
+_0x6B7F.Font = Enum.Font.Code
+_0x6B7F.TextSize = 11
+_0x6B7F.ZIndex = 69
+_0x6B7F.Parent = _0x6707
+_0x575A(_0x6B7F, 7, 0.2, Color3.fromRGB(250, 204, 21), 0.5, false)
+_0x6707.MouseButton1Click:Connect(function()
+task.spawn(function() pcall(Callback, _0x6B7F) end)
+end)
+return _0x6707, _0x6B7F
+end
+local _0x097A = {}
+local function _0xD62B(_0x4789, Text, Default, Callback)
+local _0x5BD1 = Default or false
+local _0x6707 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x6707.Size = UDim2.new(1, -4, 0, 38)
+_0x6707.BackgroundColor3 = Color3.fromRGB(20, 25, 44)
+_0x6707.BorderSizePixel = 0
+_0x6707.Text =string.char(32,32,32).. Text
+_0x6707.TextColor3 = Color3.fromRGB(248, 250, 252)
+_0x6707.Font = Enum.Font.GothamSemibold
+_0x6707.TextSize = 12
+_0x6707.TextXAlignment = Enum.TextXAlignment.Left
+_0x6707.ZIndex = 68
+_0x6707.Parent = _0x4789
+_0x575A(_0x6707, 10, 0.24, Color3.fromRGB(56, 189, 248), 0.45, false)
+local _0x422C = Instance.new(string.char(70,114,97,109,101))
+_0x422C.Size = UDim2.new(0, 44, 0, 20)
+_0x422C.Position = UDim2.new(1, -54, 0.5, -10)
+_0x422C.BackgroundColor3 = _0x5BD1 and Color3.fromRGB(168, 85, 247) or Color3.fromRGB(51, 65, 85)
+_0x422C.BorderSizePixel = 0
+_0x422C.ZIndex = 69
+_0x422C.Parent = _0x6707
+_0x575A(_0x422C, 999, 0.15, nil, nil, false)
+local _0xD10F = Instance.new(string.char(70,114,97,109,101))
+_0xD10F.Size = UDim2.new(0, 16, 0, 16)
+_0xD10F.Position = _0x5BD1 and UDim2.new(1, -18, 0.5, -8) or UDim2.new(0, 2, 0.5, -8)
+_0xD10F.BackgroundColor3 = _0x5BD1 and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(255, 255, 255)
+_0xD10F.BorderSizePixel = 0
+_0xD10F.ZIndex = 70
+_0xD10F.Parent = _0x422C
+_0x575A(_0xD10F, 999, 0.05, nil, nil, false)
+local function _0xFA8E(newVal, silent)
+_0x5BD1 = newVal
+local _0xB7C6 = _0x5BD1 and Color3.fromRGB(168, 85, 247) or Color3.fromRGB(51, 65, 85)
+local _0x4FC0 = _0x5BD1 and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(255, 255, 255)
+local _0x175B = _0x5BD1 and UDim2.new(1, -18, 0.5, -8) or UDim2.new(0, 2, 0.5, -8)
+pcall(function()
+_0xC4CF:Create(_0x422C, TweenInfo.new(0.12), {BackgroundColor3 = _0xB7C6}):Play()
+_0xC4CF:Create(_0xD10F, TweenInfo.new(0.12), {Position = _0x175B, BackgroundColor3 = _0x4FC0}):Play()
+end)
+if not silent then
+task.spawn(function() pcall(Callback, _0x5BD1) end)
+end
+end
+_0x6707.MouseButton1Click:Connect(function() _0xFA8E(not _0x5BD1, false) end)
+local _0x881A = {_0xFA8E = _0xFA8E, Get = function() return _0x5BD1 end, Default = Default or false}
+table.insert(_0x097A, _0x881A)
+return _0x881A
+end
+local function _0x1C6B(_0x4789, LabelText, InitialVal, MinVal, MaxVal, OnChange)
+local _0xDBEC = InitialVal
+local _0x3D83 = Instance.new(string.char(70,114,97,109,101))
+_0x3D83.Size = UDim2.new(1, -4, 0, 38)
+_0x3D83.BackgroundColor3 = Color3.fromRGB(18, 23, 40)
+_0x3D83.BorderSizePixel = 0
+_0x3D83.ZIndex = 68
+_0x3D83.Parent = _0x4789
+_0x575A(_0x3D83, 10, 0.24, Color3.fromRGB(56, 189, 248), 0.45, false)
+local _0xFC81 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xFC81.Size = UDim2.new(0.62, -8, 1, 0)
+_0xFC81.Position = UDim2.new(0, 10, 0, 0)
+_0xFC81.BackgroundTransparency = 1
+_0xFC81.Text = LabelText
+_0xFC81.TextColor3 = Color3.fromRGB(226, 232, 240)
+_0xFC81.Font = Enum.Font.GothamSemibold
+_0xFC81.TextSize = 11
+_0xFC81.TextXAlignment = Enum.TextXAlignment.Left
+_0xFC81.ZIndex = 69
+_0xFC81.Parent = _0x3D83
+local _0x2D2B = Instance.new(string.char(84,101,120,116,66,111,120))
+_0x2D2B.Size = UDim2.new(0, 96, 0, 26)
+_0x2D2B.Position = UDim2.new(1, -106, 0.5, -13)
+_0x2D2B.BackgroundColor3 = Color3.fromRGB(12, 16, 30)
+_0x2D2B.BorderSizePixel = 0
+_0x2D2B.Text = tostring(_0xDBEC)
+_0x2D2B.PlaceholderText =string.char(78,104,225,186,173,112,32,115,225,187,145,46,46,46)_0x2D2B.PlaceholderColor3 = Color3.fromRGB(100, 116, 139)
+_0x2D2B.TextColor3 = Color3.fromRGB(52, 211, 153)
+_0x2D2B.ClearTextOnFocus = false
+_0x2D2B.Font = Enum.Font.Code
+_0x2D2B.TextSize = 12
+_0x2D2B.ZIndex = 70
+_0x2D2B.Parent = _0x3D83
+_0x575A(_0x2D2B, 7, 0.18, Color3.fromRGB(52, 211, 153), 0.45, false)
+_0x2D2B.FocusLost:Connect(function()
+local _0x3896 = tonumber(tostring(_0x2D2B.Text or""):gsub(string.char(44),string.char(46)))
+if _0x3896 then
+_0xDBEC = math.clamp(_0x3896, MinVal, MaxVal)
+_0x2D2B.Text = tostring(_0xDBEC)
+pcall(OnChange, _0xDBEC)
+else
+_0x2D2B.Text = tostring(_0xDBEC)
+end
+end)
+return {Get = function() return _0xDBEC end}
+end
+local function _0x6E30(_0x4789, LabelText, InitialText, OnChange)
+local _0xE442 = InitialText
+local _0x3D83 = Instance.new(string.char(70,114,97,109,101))
+_0x3D83.Size = UDim2.new(1, -4, 0, 38)
+_0x3D83.BackgroundColor3 = Color3.fromRGB(18, 23, 40)
+_0x3D83.BorderSizePixel = 0
+_0x3D83.ZIndex = 68
+_0x3D83.Parent = _0x4789
+_0x575A(_0x3D83, 10, 0.24, Color3.fromRGB(56, 189, 248), 0.45, false)
+local _0xFC81 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xFC81.Size = UDim2.new(0.42, -6, 1, 0)
+_0xFC81.Position = UDim2.new(0, 10, 0, 0)
+_0xFC81.BackgroundTransparency = 1
+_0xFC81.Text = LabelText
+_0xFC81.TextColor3 = Color3.fromRGB(226, 232, 240)
+_0xFC81.Font = Enum.Font.GothamSemibold
+_0xFC81.TextSize = 11
+_0xFC81.TextXAlignment = Enum.TextXAlignment.Left
+_0xFC81.ZIndex = 69
+_0xFC81.Parent = _0x3D83
+local _0x2D2B = Instance.new(string.char(84,101,120,116,66,111,120))
+_0x2D2B.Size = UDim2.new(0.56, -12, 0, 26)
+_0x2D2B.Position = UDim2.new(0.44, 4, 0.5, -13)
+_0x2D2B.BackgroundColor3 = Color3.fromRGB(12, 16, 30)
+_0x2D2B.BorderSizePixel = 0
+_0x2D2B.Text = tostring(_0xE442)
+_0x2D2B.PlaceholderText =string.char(78,104,225,186,173,112,32,99,104,225,187,175,32,98,225,186,163,110,103,32,103,104,105,46,46,46)_0x2D2B.PlaceholderColor3 = Color3.fromRGB(100, 116, 139)
+_0x2D2B.TextColor3 = Color3.fromRGB(253, 224, 71)
+_0x2D2B.ClearTextOnFocus = false
+_0x2D2B.Font = Enum.Font.GothamBold
+_0x2D2B.TextSize = 11
+_0x2D2B.ZIndex = 70
+_0x2D2B.Parent = _0x3D83
+_0x575A(_0x2D2B, 7, 0.18, Color3.fromRGB(250, 204, 21), 0.45, false)
+_0x2D2B.FocusLost:Connect(function()
+_0xE442 = tostring(_0x2D2B.Text orstring.char(66,225,186,163,110,103,32,103,104,105,32,74,74,83))
+pcall(OnChange, _0xE442)
+end)
+return {Get = function() return _0xE442 end}
+end
+local function _0x6B41(_0x4789, LabelText, InitialVal, MinVal, MaxVal, StepVal, OnChange)
+local _0xDBEC = InitialVal
+local _0x3D83 = Instance.new(string.char(70,114,97,109,101))
+_0x3D83.Size = UDim2.new(1, -4, 0, 38)
+_0x3D83.BackgroundColor3 = Color3.fromRGB(18, 23, 40)
+_0x3D83.BorderSizePixel = 0
+_0x3D83.ZIndex = 68
+_0x3D83.Parent = _0x4789
+_0x575A(_0x3D83, 10, 0.24, Color3.fromRGB(168, 85, 247), 0.45, false)
+local _0xFC81 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xFC81.Size = UDim2.new(0.56, -8, 1, 0)
+_0xFC81.Position = UDim2.new(0, 10, 0, 0)
+_0xFC81.BackgroundTransparency = 1
+_0xFC81.Text = LabelText
+_0xFC81.TextColor3 = Color3.fromRGB(226, 232, 240)
+_0xFC81.Font = Enum.Font.GothamSemibold
+_0xFC81.TextSize = 11
+_0xFC81.TextXAlignment = Enum.TextXAlignment.Left
+_0xFC81.ZIndex = 69
+_0xFC81.Parent = _0x3D83
+local _0x3A3E = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x3A3E.Size = UDim2.new(0, 28, 0, 24)
+_0x3A3E.Position = UDim2.new(1, -124, 0.5, -12)
+_0x3A3E.BackgroundColor3 = Color3.fromRGB(30, 36, 58)
+_0x3A3E.Text =string.char(45)_0x3A3E.TextColor3 = Color3.fromRGB(251, 113, 133)
+_0x3A3E.Font = Enum.Font.GothamBold
+_0x3A3E.TextSize = 14
+_0x3A3E.ZIndex = 70
+_0x3A3E.Parent = _0x3D83
+_0x575A(_0x3A3E, 7, 0.2, nil, nil, false)
+local _0x7522 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x7522.Size = UDim2.new(0, 54, 0, 24)
+_0x7522.Position = UDim2.new(1, -92, 0.5, -12)
+_0x7522.BackgroundColor3 = Color3.fromRGB(12, 16, 30)
+_0x7522.Text = string.format(string.char(37,46,50,102), _0xDBEC)
+_0x7522.TextColor3 = Color3.fromRGB(103, 232, 249)
+_0x7522.Font = Enum.Font.Code
+_0x7522.TextSize = 12
+_0x7522.ZIndex = 70
+_0x7522.Parent = _0x3D83
+_0x575A(_0x7522, 7, 0.2, nil, nil, false)
+local _0x5340 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x5340.Size = UDim2.new(0, 28, 0, 24)
+_0x5340.Position = UDim2.new(1, -34, 0.5, -12)
+_0x5340.BackgroundColor3 = Color3.fromRGB(30, 36, 58)
+_0x5340.Text =string.char(43)_0x5340.TextColor3 = Color3.fromRGB(52, 211, 153)
+_0x5340.Font = Enum.Font.GothamBold
+_0x5340.TextSize = 14
+_0x5340.ZIndex = 70
+_0x5340.Parent = _0x3D83
+_0x575A(_0x5340, 7, 0.2, nil, nil, false)
+local function _0xD0B6(nextVal)
+_0xDBEC = math.clamp(math.floor((nextVal * 100) + 0.5) / 100, MinVal, MaxVal)
+_0x7522.Text = string.format(string.char(37,46,50,102), _0xDBEC)
+pcall(OnChange, _0xDBEC)
+end
+_0x3A3E.MouseButton1Click:Connect(function() _0xD0B6(_0xDBEC - StepVal) end)
+_0x5340.MouseButton1Click:Connect(function() _0xD0B6(_0xDBEC + StepVal) end)
+return {Get = function() return _0xDBEC end}
+end
+local function _0xBB64(_0x4789, Text, DefaultKey, OnKeyPressed)
+local _0x458F = DefaultKey
+local _0x7549 = false
+local _0x6707 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0x6707.Size = UDim2.new(1, -4, 0, 36)
+_0x6707.BackgroundColor3 = Color3.fromRGB(16, 21, 38)
+_0x6707.BorderSizePixel = 0
+_0x6707.Text =string.char(32,32,32).. Text
+_0x6707.TextColor3 = Color3.fromRGB(203, 213, 225)
+_0x6707.Font = Enum.Font.GothamSemibold
+_0x6707.TextSize = 11
+_0x6707.TextXAlignment = Enum.TextXAlignment.Left
+_0x6707.ZIndex = 68
+_0x6707.Parent = _0x4789
+_0x575A(_0x6707, 10, 0.24, Color3.fromRGB(168, 85, 247), 0.45, false)
+local _0x7476 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x7476.Size = UDim2.new(0, 75, 0, 22)
+_0x7476.Position = UDim2.new(1, -83, 0.5, -11)
+_0x7476.BackgroundColor3 = Color3.fromRGB(30, 36, 58)
+_0x7476.Text =string.char(91).. _0x458F.Name ..string.char(93)_0x7476.TextColor3 = Color3.fromRGB(192, 132, 252)
+_0x7476.Font = Enum.Font.Code
+_0x7476.TextSize = 11
+_0x7476.ZIndex = 69
+_0x7476.Parent = _0x6707
+_0x575A(_0x7476, 7, 0.2, nil, nil, false)
+_0x6707.MouseButton1Click:Connect(function()
+_0x7549 = true
+_0x7476.Text =string.char(91,78,72,225,186,164,78,32,80,72,195,141,77,46,46,46,93)_0x7476.TextColor3 = Color3.fromRGB(250, 204, 21)
+end)
+_0x830B.InputBegan:Connect(function(input, gameProcessed)
+if not _0xF013 or _0xE4B1 then return end
+if _0x7549 and input.UserInputType == Enum.UserInputType.Keyboard then
+if input.KeyCode ~= Enum.KeyCode.Unknown then
+_0x458F = input.KeyCode
+_0x7476.Text =string.char(91).. _0x458F.Name ..string.char(93)_0x7476.TextColor3 = Color3.fromRGB(192, 132, 252)
+_0x7549 = false
+end
+return
+end
+if not gameProcessed and not _0x7549 and input.UserInputType == Enum.UserInputType.Keyboard then
+if input.KeyCode == _0x458F then
+task.spawn(function() pcall(OnKeyPressed) end)
+end
+end
+end)
+endlocal _0x2363 = _0x11B0(string.char(77,111,118,101,32,38,32,70,80,83))
+local _0x90DB = _0x11B0(string.char(65,117,116,111,80,108,97,121,32,38,32,71,111,106,111))
+local _0x900C = _0x11B0(string.char(65,105,109,98,111,116,32,38,32,69,83,80))
+local _0xEE87 = _0x11B0(string.char(75,104,111,32,196,144,225,187,147,32,74,74,83))
+local _0xEA44 = _0x11B0(string.char(67,104,225,187,141,110,32,84,97,114,103,101,116))
+local _0x1DE9 = {
+BypassRunning = false,
+FlyActive = false,
+DeadFlyActive = true,
+NoclipActive = false,
+SpeedActive = false,
+FastWTele = true,
+WSprintSpeed = 135,
+TeleStepDist = 26,
+SpinActive = false,
+AntiKnockback = true,
+AutoDodgeLowHP = false,
+ReturnOnRespawn = true,
+AutoHealEat = false,
+HealThresholdPct = 70,
+AutoPickupNear = false,
+ShowExtraFloats = true,AntiBanEnabled = true,
+AutoRageGR = true,
+RPressTwiceMode = true,
+NHoldMode = true,
+NHoldActive = false,AutoPlayFull = false,
+AutoPlaySkills = true,
+AutoPlayRespawnR = true,
+AutoPlayOrbitDist = 1.65,
+AutoPlaySat = 120,
+AutoPlaySkillDelay = 0.42,TeleOmniGojo = false,
+TeleOmniSat = 140,
+TeleOmniUltraDist = 0.55,
+TeleOmniAttackWindow = 0.35,
+TeleOmniPauseDuration = 0.20,
+TeleOmniSprintDuration = 0.45,
+TeleOmniSprintSpeed = 185,
+TeleOmniSessionId = 0,BringAndDamageAll = false,
+BringFrontDist = 4.2,
+BringHeightOffset = 0.0,
+BringLockAnchored = true,HitboxExpand = false,
+HitboxSize = 18,Gojo02 = false,
+GojoSessionId = 0,
+GojoAutoSkill = true,
+GojoBehindDist = 1.05,
+GojoSat = 140,
+KillSat = 65,
+ForceDamageMode = true,
+KillAll = false,
+KillAllServerAlive = false,
+KillAllSwitchInterval = 0.25,
+AutoBlackHoleGR = false,
+BlackHoleSessionId = 0,
+AutoLSequence = true,Aimlock = false,
+LockCamToTarget = true,
+ESP = false,
+ESPLine = true,
+ESPBox = true,
+SelectedTargetModel = nil,
+SelectedTargetLabel = nil,SignText =string.char(80,72,85,89,32,72,85,66,32,82,65,89,70,73,68,69,76),
+ReplaceThreatEmote = false,
+AutoSniperScanTele = false
+}
+local _0x2DF7 = CFrame.new(0, 25, 0)
+local _0xE78E = nil
+local _0x919A = 0
+local _0x73D2 = 0
+local _0xC826 = 0
+local _0x05DA = 0
+local _0x9713 = 0
+local _0x7046 = 0
+local _0xA3CB = 0
+local _0x0567 = 0
+local _0x62AF = nil
+local _0x7571 = 0
+local _0xAD23 = 0
+local _0x7B63 = 0
+local _0x8C1B = 1
+local _0xC123 = 0
+local _0x71CC = 0
+local _0x346D = 0
+local _0x5831 = false
+local _0x1E00 = 1
+local _0x6B5F = nil
+local _0x6573 = 0
+local _0x661E = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x661E.Size = UDim2.new(1, -4, 0, 28)
+_0x661E.BackgroundColor3 = Color3.fromRGB(24, 18, 46)
+_0x661E.Text =string.char(32,32,32,74,74,83,32,78,225,187,153,45,62,71,43,82,58,32,79,78,32,124,32,82,40,120,50,41,58,32,79,78,32,124,32,78,40,72,111,108,100,41,58,32,79,78,32,124,32,65,110,116,105,66,97,110,58,32,79,78)_0x661E.TextColor3 = Color3.fromRGB(250, 204, 21)
+_0x661E.Font = Enum.Font.Code
+_0x661E.TextSize = 11
+_0x661E.TextXAlignment = Enum.TextXAlignment.Left
+_0x661E.ZIndex = 66
+_0x661E.Parent = _0x90DB
+_0x575A(_0x661E, 8, 0.2, Color3.fromRGB(168, 85, 247), 0.45, false)
+local function _0x4183()
+_0x661E.Text = string.format(string.char(32,32,32,74,74,83,32,78,225,187,153,45,62,71,43,82,58,37,115,32,124,32,82,40,120,50,41,58,37,115,32,124,32,78,40,72,111,108,100,41,58,37,115,32,124,32,65,110,116,105,66,97,110,58,37,115),
+_0x1DE9.AutoRageGR andstring.char(79,78)orstring.char(79,70,70),
+_0x1DE9.RPressTwiceMode andstring.char(79,78)orstring.char(79,70,70),
+_0x1DE9.NHoldMode andstring.char(79,78)orstring.char(79,70,70),
+_0x1DE9.AntiBanEnabled andstring.char(79,78)orstring.char(79,70,70))
+end
+local function _0xE4C0(_0xEC56)
+if not _0xEC56 or not _0xEC56.Parent then return false end
+local _0xDF2A = _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x2F86 = _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or _0xEC56:FindFirstChild(string.char(84,111,114,115,111)) or _0xEC56:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+if not _0xDF2A or not _0x2F86 then return false end
+if _0xDF2A.Health <= 0 then return false end
+if _0xDF2A:GetState() == Enum.HumanoidStateType.Dead then return false end
+if _0x2F86.Position.Y <= -200 then return false end
+return true
+end
+local function _0xC872(keyCode)
+pcall(function()
+if _0x2F80 then
+_0x2F80:SendKeyEvent(true, keyCode, false, game)
+end
+end)
+end
+local function _0xF410(keyCode)
+pcall(function()
+if _0x2F80 then
+_0x2F80:SendKeyEvent(false, keyCode, false, game)
+end
+end)
+end
+local function _0x755C(active)
+if active then
+if not _0x1DE9.NHoldActive then
+_0x1DE9.NHoldActive = true
+_0xC872(Enum.KeyCode.N)
+end
+else
+if _0x1DE9.NHoldActive then
+_0x1DE9.NHoldActive = false
+_0xF410(Enum.KeyCode.N)
+end
+end
+end
+local function _0xC65F()
+if _0x5831 then return end
+_0x5831 = true
+task.spawn(function()
+_0xF410(Enum.KeyCode.R)
+_0xC872(Enum.KeyCode.R)
+task.wait(0.025)
+_0xF410(Enum.KeyCode.R)
+task.wait(0.07)
+_0xC872(Enum.KeyCode.R)
+task.wait(0.025)
+_0xF410(Enum.KeyCode.R)
+_0x5831 = false
+end)
+end
+local function _0x04E5()
+if (tick() - _0x346D) < 1.5 then return end
+_0x346D = tick()
+task.spawn(function()
+_0x661E.Text =string.char(32,32,32,74,74,83,32,196,144,225,186,167,121,32,65,119,97,107,101,110,105,110,103,32,45,62,32,78,104,225,186,165,110,32,91,71,93,32,114,225,187,147,105,32,91,82,93,46,46,46)_0xF410(Enum.KeyCode.G)
+_0xC872(Enum.KeyCode.G)
+task.wait(0.035)
+_0xF410(Enum.KeyCode.G)
+task.wait(0.10)
+if _0x1DE9.RPressTwiceMode then
+_0xC65F()
+else
+_0xF410(Enum.KeyCode.R)
+_0xC872(Enum.KeyCode.R)
+task.wait(0.03)
+_0xF410(Enum.KeyCode.R)
+end
+end)
+endlocal _0x88E8 = {string.char(97,119,97,107,101,110),string.char(97,119,97,107,101,110,105,110,103),string.char(117,108,116),string.char(117,108,116,105,109,97,116,101),string.char(114,97,103,101),string.char(110,225,187,153),string.char(110,111),string.char(109,101,116,101,114),string.char(100,111,109,97,105,110),string.char(101,110,101,114,103,121),string.char(99,117,114,115,101,100),string.char(115,112,101,99,105,97,108),string.char(98,97,114)}
+local function _0x40C1()
+local _0xEC56 = _0x2C73.Character
+if _0xEC56 then
+for attrName, attrVal in pairs(_0xEC56:GetAttributes()) do
+local _0xE05B = string.lower(tostring(attrName))
+if type(attrVal) ==string.char(110,117,109,98,101,114)and attrVal >= 98 then
+for _0xFE8A, kw in ipairs(_0x88E8) do
+if string.find(_0xE05B, kw, 1, true) then
+return true
+end
+end
+elseif attrVal == true and (string.find(_0xE05B,string.char(97,119,97,107,101,110), 1, true) or string.find(_0xE05B,string.char(117,108,116), 1, true)) then
+return true
+end
+end
+end
+local _0xADD4 = {_0x2C73:FindFirstChild(string.char(108,101,97,100,101,114,115,116,97,116,115)), _0x2C73, _0xEC56}
+for _0xFE8A, _0x55CE in ipairs(_0xADD4) do
+if _0x55CE then
+for _0xFE8A, _0x881A in ipairs(_0x55CE:GetDescendants()) do
+if _0x881A:IsA(string.char(78,117,109,98,101,114,86,97,108,117,101)) or _0x881A:IsA(string.char(73,110,116,86,97,108,117,101)) then
+local _0xE05B = string.lower(_0x881A.Name)
+for _0xFE8A, kw in ipairs(_0x88E8) do
+if string.find(_0xE05B, kw, 1, true) then
+local _0xF90C = _0x881A:GetAttribute(string.char(77,97,120)) or _0x881A:GetAttribute(string.char(77,97,120,86,97,108,117,101)) or 100
+if tonumber(_0xF90C) and tonumber(_0xF90C) > 0 and _0x881A.Value >= (tonumber(_0xF90C) * 0.98) then
+return true
+end
+end
+end
+end
+end
+end
+end
+local _0x1882 = false
+pcall(function()
+for _0xFE8A, g in ipairs(_0xD050:GetDescendants()) do
+if g ~= _0x2898 and g ~= _0x0401 and not g:IsDescendantOf(_0x2898) and not g:IsDescendantOf(_0x0401) then
+if g:IsA(string.char(70,114,97,109,101)) and g.Visible then
+local _0xE2D3 = string.lower(tostring(g.Name) ..string.char(32).. tostring(g.Parent and g.Parent.Name or""))
+local _0x5984 = false
+for _0xFE8A, kw in ipairs(_0x88E8) do
+if string.find(_0xE2D3, kw, 1, true) then
+_0x5984 = true
+break
+end
+end
+local _0x808F = false
+pcall(function()
+if g.AbsoluteSize.X >= 110 and g.AbsoluteSize.Y >= 4 and g.AbsoluteSize.Y <= 36 then
+if g.Size.X.Scale >= 0.96 and g.Parent and g.Parent:IsA(string.char(71,117,105,79,98,106,101,99,116)) then
+local _0xDD2F = g.Parent.AbsolutePosition.Y
+local _0xA8D1 = _0x5123.ViewportSize.Y
+if _0xA8D1 > 0 and (_0xDD2F / _0xA8D1) >= 0.72 then
+_0x808F = true
+end
+end
+end
+end)
+if (_0x5984 and g.Size.X.Scale >= 0.96) or _0x808F then
+_0x1882 = true
+break
+end
+elseif g:IsA(string.char(84,101,120,116,76,97,98,101,108)) and g.Visible then
+local _0xE69A = string.lower(tostring(g.Text or""))
+if string.find(_0xE69A,string.char(97,119,97,107,101,110,105,110,103), 1, true) or string.find(_0xE69A,string.char(49,48,48,37), 1, true) or string.find(_0xE69A,string.char(117,108,116,105,109,97,116,101), 1, true) then
+local _0x67FE = string.lower(tostring(g.Name) ..string.char(32).. tostring(g.Parent and g.Parent.Name or"") ..string.char(32).. _0xE69A)
+for _0xFE8A, kw in ipairs(_0x88E8) do
+if string.find(_0x67FE, kw, 1, true) then
+_0x1882 = true
+break
+end
+end
+end
+end
+end
+if _0x1882 then break end
+end
+end)
+return _0x1882
+endpcall(function()
+if type(hookmetamethod) ==string.char(102,117,110,99,116,105,111,110)and type(getnamecallmethod) ==string.char(102,117,110,99,116,105,111,110)then
+local _0x0728
+_0x0728 = hookmetamethod(game,string.char(95,95,110,97,109,101,99,97,108,108), function(self, ...)
+if _0x1DE9.AntiBanEnabled and not _0xE4B1 and self == _0x2C73 then
+local _0x610C = getnamecallmethod()
+if _0x610C ==string.char(75,105,99,107)or _0x610C ==string.char(107,105,99,107)then
+return nil
+end
+end
+return _0x0728(self, ...)
+end)
+end
+end)
+_0x1B44.ErrorMessageChanged:Connect(function(_0x5A34)
+if _0x1DE9.AntiBanEnabled and _0x5A34 and #tostring(_0x5A34) > 0 then
+_0x1DE9.AutoPlayFull = false
+_0x1DE9.TeleOmniGojo = false
+_0x1DE9.BringAndDamageAll = false
+_0x1DE9.KillAllServerAlive = false
+_0x755C(false)
+pcall(function()
+local _0x2F86 = _0x2C73.Character and _0x2C73.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.WalkSpeed = 16 _0xDF2A.AutoRotate = true end
+if _0x2F86 then _0x2F86.AssemblyLinearVelocity = Vector3.zero end
+end)
+end
+end)
+local function _0xCF34()
+_0xF410(Enum.KeyCode.One)
+_0xF410(Enum.KeyCode.Two)
+_0xF410(Enum.KeyCode.Three)
+_0xF410(Enum.KeyCode.Four)
+_0xF410(Enum.KeyCode.G)
+_0xF410(Enum.KeyCode.R)
+_0x755C(false)
+end
+local function _0x598E(keyCode)
+pcall(function()
+if _0x2F80 then
+_0x2F80:SendKeyEvent(true, keyCode, false, game)
+task.wait(0.018)
+_0x2F80:SendKeyEvent(false, keyCode, false, game)
+end
+end)
+end
+local function _0xBF25(keyCode, _0xC19E)
+if (not _0x1DE9.Gojo02 and not _0x1DE9.TeleOmniGojo and not _0x1DE9.BringAndDamageAll and not _0x1DE9.AutoPlayFull) or (_0x1DE9.Gojo02 and _0x1DE9.GojoSessionId ~= _0xC19E) or _0xE4B1 then return end
+if keyCode == Enum.KeyCode.R and _0x1DE9.RPressTwiceMode then
+_0xC65F()
+return
+end
+if keyCode == Enum.KeyCode.N and _0x1DE9.NHoldMode then
+_0x755C(true)
+return
+end
+_0x598E(keyCode)
+end
+local function _0x8979()
+_0xF410(Enum.KeyCode.G)
+_0xF410(Enum.KeyCode.R)
+_0x598E(Enum.KeyCode.G)
+task.wait(0.09)
+if _0x1DE9.RPressTwiceMode then
+_0xC65F()
+else
+_0x598E(Enum.KeyCode.R)
+_0xF410(Enum.KeyCode.R)
+end
+_0xF410(Enum.KeyCode.G)
+endlocal _0xA4BA = {string.char(104,101,97,108),string.char(109,101,100),string.char(112,111,116,105,111,110),string.char(98,97,110,100,97,103,101),string.char(102,111,111,100),string.char(101,97,116),string.char(98,101,114,114,121),string.char(97,112,112,108,101),string.char(109,101,97,116),string.char(115,116,101,97,107),string.char(115,111,117,112),string.char(98,114,101,97,100),string.char(104,112),string.char(104,101,97,108,116,104),string.char(109,195,161,117),string.char(109,97,117),string.char(196,131,110),string.char(97,110),string.char(115,111,100,97)}
+local function _0x9BE1()
+local _0xEC56 = _0x2C73.Character
+local _0xDF2A = _0xEC56 and _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x784B = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+if not _0xEC56 or not _0xDF2A or _0xDF2A.Health <= 0 or not _0x784B then return false end
+for _0xFE8A, _0xE0C4 in ipairs(_0x784B:GetChildren()) do
+if _0xE0C4:IsA(string.char(84,111,111,108)) and _0xE0C4.Name ~=string.char(66,225,186,163,110,103,32,103,104,105)then
+local _0xE05B = string.lower(_0xE0C4.Name)
+local _0x81C2 = false
+for _0xFE8A, kw in ipairs(_0xA4BA) do
+if string.find(_0xE05B, kw, 1, true) then
+_0x81C2 = true
+break
+end
+end
+if _0x81C2 then
+pcall(function()
+_0xDF2A:EquipTool(_0xE0C4)
+task.wait(0.06)
+_0xE0C4:Activate()
+end)
+return true
+end
+end
+end
+return false
+end
+local function _0xB736(maxRadius)
+local _0xEC56 = _0x2C73.Character
+local _0x2F86 = _0xEC56 and _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if not _0x2F86 then return 0 end
+local _0xE070 = 0
+local _0x5521 = maxRadius or 18
+pcall(function()
+for _0xFE8A, desc in ipairs(workspace:GetDescendants()) do
+if not desc:IsDescendantOf(_0xEC56) then
+if desc:IsA(string.char(80,114,111,120,105,109,105,116,121,80,114,111,109,112,116)) and type(fireproximityprompt) ==string.char(102,117,110,99,116,105,111,110)then
+local _0x30EE = desc.Parent
+local _0x66EE = _0x30EE and (_0x30EE:IsA(string.char(66,97,115,101,80,97,114,116)) and _0x30EE.Position or (_0x30EE:IsA(string.char(77,111,100,101,108)) and _0x30EE.PrimaryPart and _0x30EE.PrimaryPart.Position))
+if _0x66EE and (_0x66EE - _0x2F86.Position).Magnitude <= math.max(_0x5521, desc.MaxActivationDistance + 6) then
+fireproximityprompt(desc)
+_0xE070 = _0xE070 + 1
+end
+elseif desc:IsA(string.char(67,108,105,99,107,68,101,116,101,99,116,111,114)) and type(fireclickdetector) ==string.char(102,117,110,99,116,105,111,110)then
+local _0x30EE = desc.Parent
+local _0x66EE = _0x30EE and (_0x30EE:IsA(string.char(66,97,115,101,80,97,114,116)) and _0x30EE.Position or (_0x30EE:IsA(string.char(77,111,100,101,108)) and _0x30EE.PrimaryPart and _0x30EE.PrimaryPart.Position))
+if _0x66EE and (_0x66EE - _0x2F86.Position).Magnitude <= math.max(_0x5521, desc.MaxActivationDistance + 6) then
+fireclickdetector(desc)
+_0xE070 = _0xE070 + 1
+end
+end
+end
+end
+end)
+return _0xE070
+endlocal _0xD13D = {string.char(104,105,116),string.char(100,97,109,97,103,101),string.char(100,109,103),string.char(97,116,116,97,99,107),string.char(115,119,105,110,103),string.char(112,117,110,99,104),string.char(107,105,99,107),string.char(115,116,114,105,107,101),string.char(115,107,105,108,108),string.char(97,98,105,108,105,116,121),string.char(99,111,109,98,97,116),string.char(109,49),string.char(104,117,114,116),string.char(115,108,97,115,104),string.char(115,104,111,111,116)}
+local _0xD609 = {}
+local _0xB7B5 = 0
+local function _0xF5E5()
+if (tick() - _0xB7B5) < 3.0 and #_0xD609 > 0 then
+return _0xD609
+end
+_0xB7B5 = tick()
+table.clear(_0xD609)
+local _0x2830 = {_0x960A, workspace, _0x2C73.Character}
+for _0xFE8A, _0x3161 in ipairs(_0x2830) do
+if _0x3161 then
+pcall(function()
+for _0xFE8A, _0xCA1C in ipairs(_0x3161:GetDescendants()) do
+if _0xCA1C:IsA(string.char(82,101,109,111,116,101,69,118,101,110,116)) or _0xCA1C:IsA(string.char(82,101,109,111,116,101,70,117,110,99,116,105,111,110)) then
+local _0xE05B = string.lower(_0xCA1C.Name)
+for _0xFE8A, kw in ipairs(_0xD13D) do
+if string.find(_0xE05B, kw, 1, true) then
+table.insert(_0xD609, _0xCA1C)
+break
+end
+end
+end
+end
+end)
+end
+end
+return _0xD609
+end
+local function _0xEDD7(targetModel, targetRoot, targetHum)
+if not _0x1DE9.ForceDamageMode or not targetModel or not targetRoot then return end
+local _0x93B6 = _0xF5E5()
+local _0x3AEC = _0x2C73.Character
+local _0x8058 = _0x3AEC and _0x3AEC:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0x319C = targetModel:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or targetModel:FindFirstChild(string.char(72,101,97,100)) or targetRoot
+for i = 1, math.min(#_0x93B6, 14) do
+local _0xC96F = _0x93B6[i]
+if _0xC96F and _0xC96F.Parent then
+pcall(function()
+if _0xC96F:IsA(string.char(82,101,109,111,116,101,69,118,101,110,116)) then
+_0xC96F:FireServer(targetModel)
+_0xC96F:FireServer(targetHum)
+_0xC96F:FireServer(_0x319C, targetRoot.Position)
+_0xC96F:FireServer(targetRoot.Position, _0x8058 and _0x8058.CFrame.LookVector or Vector3.new(0, 0, -1))
+_0xC96F:FireServer({Target = targetModel, Humanoid = targetHum, RootPart = targetRoot, Position = targetRoot.Position})
+elseif _0xC96F:IsA(string.char(82,101,109,111,116,101,70,117,110,99,116,105,111,110)) then
+task.spawn(function()
+pcall(function() _0xC96F:InvokeServer(targetModel) end)
+pcall(function() _0xC96F:InvokeServer(_0x319C, targetRoot.Position) end)
+end)
+end
+end)
+end
+end
+end
+local _0x99FB = 0
+local function _0x9CBF(satVal, targetModel, targetRoot, targetHum)
+if _0xE4B1 then return end
+local _0x3146 = math.clamp(tonumber(satVal) or 65, 1, 200)
+local _0xCAFA = math.max(0.012, 0.055 - (_0x3146 * 0.00035))
+if _0x1DE9.AntiBanEnabled then
+_0xCAFA = math.max(0.025, _0xCAFA)
+end
+if (tick() - _0x99FB) < _0xCAFA then return end
+_0x99FB = tick()
+local _0xEC56 = _0x2C73.Character
+if not _0xEC56 then return end
+local _0xDF2A = _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x8893 = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+local _0x5D94 = _0xEC56:FindFirstChildOfClass(string.char(84,111,111,108))
+if not _0x5D94 and _0x8893 then
+for _0xFE8A, t in ipairs(_0x8893:GetChildren()) do
+if t:IsA(string.char(84,111,111,108)) and t.Name ~=string.char(66,225,186,163,110,103,32,103,104,105)then
+pcall(function()
+if _0xDF2A then _0xDF2A:EquipTool(t) else t.Parent = _0xEC56 end
+end)
+_0x5D94 = t
+break
+end
+end
+end
+if _0x5D94 and _0x5D94.Name ~=string.char(66,225,186,163,110,103,32,103,104,105)then
+pcall(function()
+_0x5D94:Activate()
+end)
+end
+pcall(function()
+if _0x2F80 then
+local _0xBC17 = _0x5123.ViewportSize
+local _0x239F, _0x1E45 = _0xBC17.X * 0.5, _0xBC17.Y * 0.5
+_0x2F80:SendMouseButtonEvent(_0x239F, _0x1E45, 0, true, game, 1)
+_0x2F80:SendMouseButtonEvent(_0x239F, _0x1E45, 0, false, game, 1)
+end
+end)
+if _0x1DE9.ForceDamageMode and targetModel and targetRoot then
+_0xEDD7(targetModel, targetRoot, targetHum)
+end
+end
+local function _0x9EAA(enabled)
+local _0xA036 = math.clamp(tonumber(_0x1DE9.HitboxSize) or 18, 2, 80)
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and plr.Character then
+local _0x2F86 = plr.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if _0x2F86 and _0x2F86:IsA(string.char(66,97,115,101,80,97,114,116)) then
+pcall(function()
+if enabled and _0xE4C0(plr.Character) then
+_0x2F86.Size = Vector3.new(_0xA036, _0xA036, _0xA036)
+_0x2F86.Transparency = 0.72
+_0x2F86.BrickColor = BrickColor.new(string.char(82,111,121,97,108,32,112,117,114,112,108,101))
+_0x2F86.Material = Enum.Material.Neon
+_0x2F86.CanCollide = false
+else
+_0x2F86.Size = Vector3.new(2, 2, 1)
+_0x2F86.Transparency = 1
+_0x2F86.Material = Enum.Material.Plastic
+end
+end)
+end
+end
+end
+endlocal function _0x2361()
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and plr.Character then
+local _0x2F86 = plr.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if _0x2F86 then
+pcall(function()
+_0x2F86.Anchored = false
+end)
+end
+end
+end
+end
+local function _0x3D9C(_0x3AEC, _0x8058, _0xAB7F)
+if not _0x3AEC or not _0x8058 or not _0xAB7F then return 0 end
+local _0x75E8 = math.clamp(tonumber(_0x1DE9.BringFrontDist) or 4.2, 1.0, 18.0)
+local _0xA3DF = math.clamp(tonumber(_0x1DE9.BringHeightOffset) or 0.0, -5.0, 10.0)
+local _0x931E = _0x8058.CFrame.LookVector
+local _0x1F58 = Vector3.new(_0x931E.X, 0, _0x931E.Z)
+if _0x1F58.Magnitude < 0.05 then _0x1F58 = Vector3.new(0, 0, -1) else _0x1F58 = _0x1F58.Unit end
+local _0x40D1 = _0x8058.Position + (_0x1F58 * _0x75E8) + Vector3.new(0, _0xA3DF, 0)
+local _0x2712 = {}
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+local _0xE730 = plr.Character
+local _0x3434 = _0xE730:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or _0xE730:FindFirstChild(string.char(84,111,114,115,111)) or _0xE730:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+local _0xCABF = _0xE730:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0x3434 and _0xCABF then
+pcall(function()
+_0x3434.AssemblyLinearVelocity = Vector3.zero
+_0x3434.AssemblyAngularVelocity = Vector3.zero
+_0x3434.Anchored = _0x1DE9.BringLockAnchored
+local _0x773D = CFrame.new(_0x40D1, _0x8058.Position)
+_0xE730:PivotTo(_0x773D)
+_0x3434.CFrame = _0x773D
+for _0xFE8A, part in ipairs(_0xE730:GetDescendants()) do
+if part:IsA(string.char(66,97,115,101,80,97,114,116)) then
+part.CanCollide = false
+end
+end
+end)
+table.insert(_0x2712, {Char = _0xE730, Root = _0x3434, Hum = _0xCABF})
+end
+end
+end
+if #_0x2712 > 0 then
+_0x8058.CFrame = CFrame.new(_0x8058.Position, Vector3.new(_0x40D1.X, _0x8058.Position.Y, _0x40D1.Z))
+local _0x0FAF = _0x2712[1]
+_0x9CBF(math.max(_0x1DE9.KillSat, 110), _0x0FAF.Char, _0x0FAF.Root, _0x0FAF.Hum)
+for i = 2, math.min(#_0x2712, 14) do
+local _0x10A5 = _0x2712[i]
+_0xEDD7(_0x10A5.Char, _0x10A5.Root, _0x10A5.Hum)
+end
+if (tick() - _0x71CC) >= 0.55 then
+_0x71CC = tick()
+task.spawn(function()
+_0xBF25(Enum.KeyCode.One, _0x1DE9.GojoSessionId)
+_0xBF25(Enum.KeyCode.Two, _0x1DE9.GojoSessionId)
+_0xBF25(Enum.KeyCode.Three, _0x1DE9.GojoSessionId)
+_0xBF25(Enum.KeyCode.Four, _0x1DE9.GojoSessionId)
+end)
+end
+end
+return #_0x2712
+endlocal _0x6A1B = {string.char(115,110,105,112,101,114),string.char(114,105,102,108,101),string.char(97,119,112),string.char(97,119,109),string.char(98,97,114,114,101,116,116),string.char(107,97,114,57,56),string.char(109,50,52),string.char(115,118,100),string.char(100,114,97,103,117,110,111,118),string.char(114,97,105,108,103,117,110),string.char(109,97,114,107,115,109,97,110),string.char(115,195,186,110,103,32,116,225,187,137,97),string.char(115,117,110,103,32,116,105,97),string.char(115,195,186,110,103,32,110,103,225,186,175,109),string.char(115,117,110,103,32,110,103,97,109),string.char(116,105,97)}
+local function _0xA493(str)
+local _0xE05B = string.lower(tostring(str or""))
+for _0xFE8A, kw in ipairs(_0x6A1B) do
+if string.find(_0xE05B, kw, 1, true) then
+return true
+end
+end
+return false
+end
+local function _0x743E(inst)
+local _0x3AEC = _0x2C73.Character
+local _0xE7A7 = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+if (_0x3AEC and inst:IsDescendantOf(_0x3AEC)) or (_0xE7A7 and inst:IsDescendantOf(_0xE7A7)) then
+return true
+end
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 then
+if (plr.Character and inst:IsDescendantOf(plr.Character)) or (plr:FindFirstChild(string.char(66,97,99,107,112,97,99,107)) and inst:IsDescendantOf(plr:FindFirstChild(string.char(66,97,99,107,112,97,99,107)))) then
+return true
+end
+end
+end
+return false
+end
+local function _0x5070(inst)
+if not inst then return nil, nil end
+if inst:IsA(string.char(66,97,115,101,80,97,114,116)) then
+return inst.Position, inst
+end
+if inst:IsA(string.char(84,111,111,108)) then
+local _0x7051 = inst:FindFirstChild(string.char(72,97,110,100,108,101)) or inst:FindFirstChildWhichIsA(string.char(66,97,115,101,80,97,114,116), true)
+if _0x7051 then return _0x7051.Position, _0x7051 end
+end
+if inst:IsA(string.char(77,111,100,101,108)) then
+local _0x30EE = inst.PrimaryPart or inst:FindFirstChild(string.char(72,97,110,100,108,101)) or inst:FindFirstChildWhichIsA(string.char(66,97,115,101,80,97,114,116), true)
+if _0x30EE then return _0x30EE.Position, _0x30EE end
+end
+local _0x8AB1 = inst:FindFirstAncestorWhichIsA(string.char(66,97,115,101,80,97,114,116)) or inst:FindFirstAncestorWhichIsA(string.char(77,111,100,101,108))
+if _0x8AB1 then
+return _0x5070(_0x8AB1)
+end
+return nil, nil
+end
+local function _0xF316()
+local _0x3AEC = _0x2C73.Character
+local _0x8058 = _0x3AEC and _0x3AEC:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if not _0x8058 then return nil, nil, nil end
+local _0xCD8A, _0xB67D, _0x60C0 = nil, nil, nil
+local _0x9E14 = math.huge
+pcall(function()
+for _0xFE8A, desc in ipairs(workspace:GetDescendants()) do
+if not _0x743E(desc) then
+local _0x81C2 = _0xA493(desc.Name)
+if not _0x81C2 and (desc:IsA(string.char(80,114,111,120,105,109,105,116,121,80,114,111,109,112,116)) or desc:IsA(string.char(67,108,105,99,107,68,101,116,101,99,116,111,114))) then
+local _0x0EFC = desc.Parent
+if _0x0EFC and (_0xA493(_0x0EFC.Name) or (desc:IsA(string.char(80,114,111,120,105,109,105,116,121,80,114,111,109,112,116)) and (_0xA493(desc.ObjectText) or _0xA493(desc.ActionText)))) then
+_0x81C2 = true
+end
+end
+if _0x81C2 then
+local _0x66EE = _0x5070(desc)
+if _0x66EE and _0x66EE.Y > -200 then
+local _0xCA1C = (_0x66EE - _0x8058.Position).Magnitude
+if _0xCA1C < _0x9E14 then
+_0x9E14 = _0xCA1C
+_0xCD8A = desc
+_0xB67D = _0x66EE
+_0x60C0 = desc.Name
+end
+end
+end
+end
+end
+end)
+return _0xCD8A, _0xB67D, _0x60C0
+end
+local function _0x0667()
+local _0xEC56 = _0x2C73.Character
+local _0x2F86 = _0xEC56 and _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xDF2A = _0xEC56 and _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x8893 = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+if not _0xEC56 or not _0x2F86 then
+return false,string.char(78,104,195,162,110,32,118,225,186,173,116,32,99,104,198,176,97,32,115,225,186,181,110,32,115,195,160,110,103,33)end
+if _0x8893 then
+for _0xFE8A, t in ipairs(_0x8893:GetChildren()) do
+if t:IsA(string.char(84,111,111,108)) and _0xA493(t.Name) then
+if _0xDF2A then pcall(function() _0xDF2A:EquipTool(t) end) end
+return true,string.char(196,144,195,163,32,116,114,97,110,103,32,98,225,187,139,32,115,195,186,110,103,32,116,225,187,137,97,32,116,225,187,171,32,116,195,186,105,58,32).. t.Name
+end
+end
+end
+local _0xDDE1, _0x0427, _0xF00C = _0xF316()
+if not _0xDDE1 or not _0x0427 then
+return false,string.char(75,104,195,180,110,103,32,116,195,172,109,32,116,104,225,186,165,121,32,115,195,186,110,103,32,116,225,187,137,97,32,116,114,195,170,110,32,109,97,112,33)end
+pcall(function()
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+_0x2F86.CFrame = CFrame.new(_0x0427 + Vector3.new(0, 2.2, 0))
+end)
+pcall(function()
+local _0x05C4 = _0xDDE1:IsA(string.char(84,111,111,108)) and _0xDDE1 or _0xDDE1:FindFirstAncestorOfClass(string.char(84,111,111,108))
+if _0x05C4 and _0x8893 and _0x05C4.Parent == workspace then
+_0x05C4.Parent = _0x8893
+if _0xDF2A then _0xDF2A:EquipTool(_0x05C4) end
+end
+local _0x900A = _0xDDE1:IsA(string.char(66,97,115,101,80,97,114,116)) and _0xDDE1 or (_0xDDE1.Parent or _0xDDE1)
+for _0xFE8A, sub in ipairs(_0x900A:GetDescendants()) do
+if sub:IsA(string.char(80,114,111,120,105,109,105,116,121,80,114,111,109,112,116)) and type(fireproximityprompt) ==string.char(102,117,110,99,116,105,111,110)then
+fireproximityprompt(sub)
+elseif sub:IsA(string.char(67,108,105,99,107,68,101,116,101,99,116,111,114)) and type(fireclickdetector) ==string.char(102,117,110,99,116,105,111,110)then
+fireclickdetector(sub)
+end
+end
+if _0xDDE1:IsA(string.char(80,114,111,120,105,109,105,116,121,80,114,111,109,112,116)) and type(fireproximityprompt) ==string.char(102,117,110,99,116,105,111,110)then
+fireproximityprompt(_0xDDE1)
+elseif _0xDDE1:IsA(string.char(67,108,105,99,107,68,101,116,101,99,116,111,114)) and type(fireclickdetector) ==string.char(102,117,110,99,116,105,111,110)then
+fireclickdetector(_0xDDE1)
+end
+end)
+return true,string.char(196,144,195,163,32,100,225,187,139,99,104,32,99,104,117,121,225,187,131,110,32,116,225,187,155,105,32,115,195,186,110,103,32,116,225,187,137,97,58,32).. tostring(_0xF00C)
+endlocal _0x6F4A = nil
+local function _0x6B69()
+if _0x6F4A then
+pcall(function() _0x6F4A:Stop() end)
+_0x6F4A = nil
+end
+end
+local function _0x05CE(customText)
+local _0xEC56 = _0x2C73.Character
+local _0xDF2A = _0xEC56 and _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x8893 = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+if not _0xEC56 or not _0xDF2A or not _0x8893 then return end
+local _0x64BC = tostring(customText or _0x1DE9.SignText orstring.char(80,72,85,89,32,72,85,66,32,82,65,89,70,73,68,69,76))
+local _0x510F = _0xEC56:FindFirstChild(string.char(66,225,186,163,110,103,32,103,104,105)) or _0x8893:FindFirstChild(string.char(66,225,186,163,110,103,32,103,104,105))
+if _0x510F then _0x510F:Destroy() end
+local _0xE0C4 = Instance.new(string.char(84,111,111,108))
+_0xE0C4.Name =string.char(66,225,186,163,110,103,32,103,104,105)_0xE0C4.RequiresHandle = true
+_0xE0C4.CanBeDropped = false
+_0xE0C4.GripPos = Vector3.new(0, -1.1, 0)
+local _0x5BFD = Instance.new(string.char(80,97,114,116))
+_0x5BFD.Name =string.char(72,97,110,100,108,101)_0x5BFD.Size = Vector3.new(0.25, 2.2, 0.25)
+_0x5BFD.Color = Color3.fromRGB(120, 72, 32)
+_0x5BFD.Material = Enum.Material.Wood
+_0x5BFD.CanCollide = false
+_0x5BFD.Massless = true
+_0x5BFD.Parent = _0xE0C4
+local _0x195C = Instance.new(string.char(80,97,114,116))
+_0x195C.Name =string.char(66,111,97,114,100)_0x195C.Size = Vector3.new(3.6, 2.0, 0.18)
+_0x195C.Color = Color3.fromRGB(245, 241, 228)
+_0x195C.Material = Enum.Material.SmoothPlastic
+_0x195C.CanCollide = false
+_0x195C.Massless = true
+_0x195C.Parent = _0xE0C4
+local _0xEC7E = Instance.new(string.char(87,101,108,100,67,111,110,115,116,114,97,105,110,116))
+_0xEC7E.Part0 = _0x5BFD
+_0xEC7E.Part1 = _0x195C
+_0xEC7E.Parent = _0x5BFD
+_0x195C.CFrame = _0x5BFD.CFrame * CFrame.new(0, 1.5, 0)
+local _0x015E = Instance.new(string.char(83,117,114,102,97,99,101,71,117,105))
+_0x015E.Face = Enum.NormalId.Front
+_0x015E.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud
+_0x015E.PixelsPerStud = 100
+_0x015E.Parent = _0x195C
+local _0x3C9E = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0x3C9E.Size = UDim2.new(1, -16, 1, -16)
+_0x3C9E.Position = UDim2.new(0, 8, 0, 8)
+_0x3C9E.BackgroundTransparency = 1
+_0x3C9E.Text = _0x64BC
+_0x3C9E.TextColor3 = Color3.fromRGB(15, 23, 42)
+_0x3C9E.Font = Enum.Font.GothamBlack
+_0x3C9E.TextScaled = true
+_0x3C9E.TextWrapped = true
+_0x3C9E.Parent = _0x015E
+local _0x235B = _0x015E:Clone()
+_0x235B.Face = Enum.NormalId.Back
+_0x235B.Parent = _0x195C
+local _0xBAAE = Instance.new(string.char(65,110,105,109,97,116,105,111,110))
+_0xBAAE.AnimationId =string.char(114,98,120,97,115,115,101,116,105,100,58,47,47,53,48,55,55,55,48,50,51,57)_0xE0C4.Equipped:Connect(function()
+pcall(function()
+local _0xBB10 = _0xDF2A:FindFirstChildOfClass(string.char(65,110,105,109,97,116,111,114)) or _0xDF2A
+_0x6F4A = _0xBB10:LoadAnimation(_0xBAAE)
+_0x6F4A.Looped = true
+_0x6F4A:Play()
+end)
+end)
+_0xE0C4.Unequipped:Connect(_0x6B69)
+_0xE0C4.Parent = _0x8893
+pcall(function() _0xDF2A:EquipTool(_0xE0C4) end)
+end
+local _0x9970 = setmetatable({}, {__mode =string.char(107)})
+local function _0x548F()
+local _0x9DA8 = 0
+pcall(function()
+for _0xFE8A, desc in ipairs(_0xD050:GetDescendants()) do
+if desc.Parent and not desc:IsDescendantOf(_0x2898) and not desc:IsDescendantOf(_0x0401) then
+if desc:IsA(string.char(84,101,120,116,76,97,98,101,108)) or desc:IsA(string.char(84,101,120,116,66,117,116,116,111,110)) then
+local _0x1D3A = tostring(desc.Text or"")
+if string.find(_0x1D3A,string.char(196,144,101,32,100,225,187,141,97), 1, true) or string.find(string.lower(_0x1D3A),string.char(196,145,101,32,100,225,187,141,97), 1, true) then
+desc.Text = _0x1D3A:gsub(string.char(196,144,101,32,100,225,187,141,97),string.char(66,225,186,163,110,103,32,103,104,105)):gsub(string.char(196,145,101,32,100,225,187,141,97),string.char(66,225,186,163,110,103,32,103,104,105))
+_0x9DA8 = _0x9DA8 + 1
+local _0x0B08 = desc:IsA(string.char(71,117,105,66,117,116,116,111,110)) and desc or desc:FindFirstAncestorWhichIsA(string.char(71,117,105,66,117,116,116,111,110))
+if _0x0B08 and not _0x9970[_0x0B08] then
+_0x9970[_0x0B08] = true
+_0x0B08.MouseButton1Click:Connect(function()
+if _0x1DE9.ReplaceThreatEmote and not _0xE4B1 then
+task.defer(function()
+_0x05CE(_0x1DE9.SignText)
+end)
+end
+end)
+end
+end
+end
+end
+end
+end)
+return _0x9DA8
+endlocal function _0xE69E(_0xEC56, _0x2F86, _0xDF2A, targetRoot, _0xDE6A, isKill)
+if not _0xEC56 or not _0x2F86 or not _0xDF2A or not targetRoot then return end
+_0xDF2A.AutoRotate = false
+_0xDF2A.PlatformStand = false
+_0xDF2A.Sit = false
+local _0x1239 = math.clamp(tonumber(isKill and _0x1DE9.KillSat or _0x1DE9.GojoSat) or 140, 1, 250)
+if isKill then
+_0xA3CB = (_0xA3CB + (_0xDE6A or 0.016) * (_0x1239 * 1.45)) % (math.pi * 2)
+else
+_0x73D2 = (_0x73D2 + (_0xDE6A or 0.016) * (_0x1239 * 1.75)) % (math.pi * 2)
+end
+local _0x18EB = isKill and _0xA3CB or _0x73D2
+local _0xBCA4 = isKill
+and (_0x1DE9.ForceDamageMode and 0.85 or 1.45)
+or math.clamp(_0x1DE9.GojoBehindDist or 0.85, 0.45, 3.2)
+local _0xC6CB = isKill and 0.15 or (math.sin(_0x18EB * 2) * 0.25)
+local _0x3107 = targetRoot.Position + Vector3.new(math.cos(_0x18EB) * _0xBCA4, _0xC6CB, math.sin(_0x18EB) * _0xBCA4)
+local _0x4AB3 = CFrame.new(_0x3107, targetRoot.Position)
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+_0xEC56:PivotTo(_0x4AB3)
+_0x2F86.CFrame = _0x4AB3
+if _0x1DE9.ForceDamageMode or not isKill then
+pcall(function()
+for _0xFE8A, _0x30EE in ipairs(_0xEC56:GetDescendants()) do
+if _0x30EE:IsA(string.char(66,97,115,101,80,97,114,116)) then
+_0x30EE.CanCollide = false
+end
+end
+end)
+end
+end
+local _0x7FB9 = {
+Vector3.new(0, 0, 1),
+Vector3.new(0, 0, -1),
+Vector3.new(1, 0, 0),
+Vector3.new(-1, 0, 0),
+Vector3.new(0.707, 0.25, 0.707),
+Vector3.new(-0.707, -0.15, 0.707),
+Vector3.new(0.707, -0.15, -0.707),
+Vector3.new(-0.707, 0.25, -0.707),
+}
+local function _0xBE83(_0xEC56, _0x2F86, _0xDF2A, targetRoot, _0xDE6A)
+if not _0xEC56 or not _0x2F86 or not _0xDF2A or not targetRoot then return end
+_0xDF2A.AutoRotate = false
+_0xDF2A.PlatformStand = false
+_0xDF2A.Sit = false
+local _0x1239 = math.clamp(tonumber(_0x1DE9.TeleOmniSat) or 140, 1, 250)
+local _0xEE36 = math.clamp(tonumber(_0x1DE9.TeleOmniUltraDist) or 0.55, 0.30, 2.0)
+_0x9713 = (_0x9713 % #_0x7FB9) + 1
+_0x05DA = (_0x05DA + (_0xDE6A or 0.016) * (_0x1239 * 2.15)) % (math.pi * 2)
+local _0xDE4E = _0x7FB9[_0x9713]
+local _0x5DC4 = Vector3.new(math.cos(_0x05DA), math.sin(_0x05DA * 2) * 0.3, math.sin(_0x05DA))
+local _0x90FF = (_0xDE4E + _0x5DC4 * 0.45)
+if _0x90FF.Magnitude < 0.05 then _0x90FF = Vector3.new(0, 0, 1) else _0x90FF = _0x90FF.Unit end
+local _0x3107 = targetRoot.Position + (_0x90FF * _0xEE36)
+local _0x4AB3 = CFrame.new(_0x3107, targetRoot.Position)
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+_0xEC56:PivotTo(_0x4AB3)
+_0x2F86.CFrame = _0x4AB3
+pcall(function()
+for _0xFE8A, _0x30EE in ipairs(_0xEC56:GetDescendants()) do
+if _0x30EE:IsA(string.char(66,97,115,101,80,97,114,116)) then
+_0x30EE.CanCollide = false
+end
+end
+end)
+end
+local function _0x4A40()
+local _0x23F2 = _0x1DE9.SelectedTargetModel
+if _0x23F2 and _0xE4C0(_0x23F2) then
+local _0xDF2A = _0x23F2:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x3161 = _0x23F2:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or _0x23F2:FindFirstChild(string.char(84,111,114,115,111)) or _0x23F2:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+return _0x23F2, _0x3161, _0xDF2A
+end
+return nil, nil, nil
+end
+local function _0x218F()
+local _0x0572, _0xCA53, _0xD6B8 = _0x4A40()
+if _0x0572 and _0xCA53 and _0xD6B8 then
+return _0x0572, _0xCA53, _0xD6B8
+end
+local _0x3AEC = _0x2C73.Character
+local _0x8058 = _0x3AEC and _0x3AEC:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xD660 = _0x8058 and _0x8058.Position or _0x5123.CFrame.Position
+local _0xB8A5, _0x59D7, _0xA7A4 = nil, nil, nil
+local _0x9E14 = math.huge
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+local _0xDF2A = plr.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x2F86 = plr.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or plr.Character:FindFirstChild(string.char(84,111,114,115,111)) or plr.Character:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+if _0xDF2A and _0x2F86 then
+local _0xCA1C = (_0x2F86.Position - _0xD660).Magnitude
+if _0xCA1C < _0x9E14 then
+_0x9E14 = _0xCA1C
+_0xB8A5, _0x59D7, _0xA7A4 = plr.Character, _0x2F86, _0xDF2A
+end
+end
+end
+end
+return _0xB8A5, _0x59D7, _0xA7A4
+end
+local function _0xEA5C()
+local _0xC461 = {}
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+table.insert(_0xC461, plr)
+end
+end
+return _0xC461
+end
+local function _0xBAA9()
+local _0x27FB = _0xEA5C()
+if #_0x27FB == 0 then
+_0x6B5F = nil
+return nil, nil, nil, 0
+end
+local _0x37A4 = false
+if not _0x6B5F or not _0x6B5F.Parent or not _0xE4C0(_0x6B5F.Character) then
+_0x37A4 = true
+elseif (tick() - _0x6573) >= (_0x1DE9.KillAllSwitchInterval or 0.25) then
+_0x37A4 = true
+end
+if _0x37A4 then
+_0x6573 = tick()
+if #_0x27FB == 1 then
+_0x1E00 = 1
+else
+_0x1E00 = (_0x1E00 % #_0x27FB) + 1
+end
+_0x6B5F = _0x27FB[_0x1E00]
+end
+if not _0x6B5F or not _0xE4C0(_0x6B5F.Character) then
+_0x1E00 = 1
+_0x6B5F = _0x27FB[1]
+end
+local _0xEC56 = _0x6B5F.Character
+local _0xDF2A = _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x3161 = _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or _0xEC56:FindFirstChild(string.char(84,111,114,115,111)) or _0xEC56:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+return _0xEC56, _0x3161, _0xDF2A, #_0x27FB
+end
+local function _0xD297()
+local _0x9EEE = nil
+local _0x29C0 = -math.huge
+pcall(function()
+for _0xFE8A, _0x881A in ipairs(workspace:GetChildren()) do
+if _0x881A:IsA(string.char(66,97,115,101,80,97,114,116)) and _0x881A.Anchored and _0x881A.CanCollide and _0x881A.Transparency < 0.8 then
+if _0x881A.Size.X >= 10 and _0x881A.Size.Z >= 10 and _0x881A.Position.Y > 30 and _0x881A.Position.Y < 450 then
+if _0x881A.Position.Y > _0x29C0 then
+_0x29C0 = _0x881A.Position.Y
+_0x9EEE = _0x881A
+end
+end
+end
+end
+end)
+if _0x9EEE then
+return CFrame.new(_0x9EEE.Position.X, _0x9EEE.Position.Y + (_0x9EEE.Size.Y / 2) + 3.5, _0x9EEE.Position.Z)
+end
+local _0x728A = workspace:FindFirstChild(string.char(80,104,117,121,83,107,121,82,111,111,102)) or Instance.new(string.char(80,97,114,116))
+_0x728A.Name =string.char(80,104,117,121,83,107,121,82,111,111,102)_0x728A.Size = Vector3.new(40, 2, 40)
+_0x728A.Position = Vector3.new(120, 175, 120)
+_0x728A.Anchored = true
+_0x728A.CanCollide = true
+_0x728A.Transparency = 0.4
+_0x728A.Parent = workspace
+return CFrame.new(120, 180, 120)
+end_0xD62B(_0x2363,string.char(239,191,189,239,191,189,239,184,143,32,65,110,116,105,66,97,110,32,71,117,97,114,100,32,40,67,104,225,186,183,110,32,75,105,99,107,32,76,111,99,97,108,32,43,32,71,105,225,186,163,109,32,76,225,187,153,41), true, function(enabled)
+_0x1DE9.AntiBanEnabled = enabled
+_0x4183()
+end)
+_0xD62B(_0x2363,string.char(85,110,108,111,99,107,32,50,52,48,32,70,80,83,32,43,32,65,110,116,105,45,76,97,103), false, function(enabled)
+pcall(function()
+if setfpscap then setfpscap(240) end
+if enabled then
+settings().Rendering.QualityLevel = Enum.QualityLevel.Level01
+_0x434A.GlobalShadows = false
+_0x434A.FogEnd = 9e9
+end
+end)
+end)
+local _0xA05A = 36
+local _0x8544 = _0xD62B(_0x2363,string.char(49,46,32,83,112,105,110,32,40,88,111,97,121,32,78,104,97,110,104,32,43,32,86,225,186,171,110,32,67,104,225,186,161,121,32,196,144,198,176,225,187,163,99,41), false, function(enabled)
+_0x1DE9.SpinActive = enabled
+if not enabled then
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.AutoRotate = true end
+end
+end)
+local _0xC252 = _0xD62B(_0x2363,string.char(50,46,32,78,111,99,108,105,112,32,40,88,117,121,195,170,110,32,84,198,176,225,187,157,110,103,41), false, function(enabled)
+_0x1DE9.NoclipActive = enabled
+end)
+local _0xC57B = _0xD62B(_0x2363,string.char(51,46,32,83,112,101,101,100,32,40,67,104,225,186,161,121,32,87,32,78,104,97,110,104,41), false, function(enabled)
+_0x1DE9.SpeedActive = enabled
+if not enabled then
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.WalkSpeed = 16 end
+end
+end)
+_0xD62B(_0x2363,string.char(51,98,46,32,78,104,225,186,165,110,32,87,32,67,104,225,186,161,121,32,43,32,84,101,108,101,32,78,104,97,110,104), true, function(enabled)
+_0x1DE9.FastWTele = enabled
+end)
+local _0xA247 = 75
+local _0xA59D = _0xD62B(_0x2363,string.char(52,46,32,70,108,121,32,40,80,104,195,173,109,32,70,32,45,32,66,97,121,32,77,198,176,225,187,163,116,32,80,67,32,47,32,77,111,98,105,108,101,41), false, function(enabled)
+_0x1DE9.FlyActive = enabled
+end)
+_0xD62B(_0x2363,string.char(52,98,46,32,75,104,105,32,67,104,225,186,191,116,32,86,225,186,171,110,32,66,97,121,32,196,144,198,176,225,187,163,99,32,40,68,101,97,100,32,70,108,121,41), true, function(enabled)
+_0x1DE9.DeadFlyActive = enabled
+end)
+_0xD62B(_0x2363,string.char(52,99,46,32,67,104,225,187,145,110,103,32,78,103,195,163,32,38,32,67,104,225,187,145,110,103,32,196,144,225,186,169,121,32,76,195,185,105,32,40,65,110,116,105,45,75,110,111,99,107,98,97,99,107,41), true, function(enabled)
+_0x1DE9.AntiKnockback = enabled
+end)
+_0xD62B(_0x2363,string.char(52,100,46,32,84,225,187,177,32,78,195,169,32,196,144,195,178,110,32,75,104,105,32,77,195,161,117,32,68,198,176,225,187,155,105,32,51,53,37), false, function(enabled)
+_0x1DE9.AutoDodgeLowHP = enabled
+end)
+_0xD62B(_0x2363,string.char(52,101,46,32,72,225,187,147,105,32,83,105,110,104,32,84,225,187,177,32,84,101,108,101,32,86,225,187,129,32,86,225,187,139,32,84,114,195,173,32,67,197,169), true, function(enabled)
+_0x1DE9.ReturnOnRespawn = enabled
+end)
+_0xD62B(_0x2363,string.char(52,102,46,32,72,105,225,187,131,110,32,84,104,225,187,139,32,67,195,161,99,32,78,195,186,116,32,78,225,187,149,105,32,80,104,225,187,165), true, function(enabled)
+_0x1DE9.ShowExtraFloats = enabled
+if _0xF013 and not _0xE4B1 then
+for _0xFE8A, btn in ipairs(_0x6120) do
+btn.Visible = enabled
+end
+end
+end)
+local _0x8916
+_0x8916 = _0xD62B(_0x2363,string.char(53,46,32,66,121,112,97,115,115,32,40,82,101,115,101,116,32,45,62,32,67,104,225,187,151,32,75,195,173,110,32,45,62,32,84,225,187,177,32,84,225,186,175,116,41), false, function(enabled)
+if not enabled then _0x1DE9.BypassRunning = false return end
+if _0x1DE9.BypassRunning then return end
+_0x1DE9.BypassRunning = true
+local _0xC465 = _0x2C73.Character
+local _0xACFA = _0xC465 and _0xC465:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if _0xACFA then _0x2DF7 = _0xACFA.CFrame end
+local _0x6DCC = _0xD297()
+local _0xDF2A = _0xC465 and _0xC465:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.Health = 0 end
+local _0x14CB = tick()
+repeat task.wait(0.1) until (_0x2C73.Character and _0x2C73.Character ~= _0xC465 and _0x2C73.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))) or (tick() - _0x14CB > 6) or not _0x1DE9.BypassRunning
+task.wait(0.25)
+local _0x191B = _0x2C73.Character and _0x2C73.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if _0x191B and _0x1DE9.BypassRunning then
+_0x191B.AssemblyLinearVelocity = Vector3.zero
+_0x191B.CFrame = _0x6DCC
+end
+_0x1DE9.BypassRunning = false
+_0x8916.Set(false, true)
+end)
+_0xBB64(_0x2363,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,70,108,121,32,40,70,41), Enum.KeyCode.F, function() _0xA59D.Set(not _0xA59D.Get(), false) end)
+_0xBB64(_0x2363,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,83,112,105,110,32,40,86,41), Enum.KeyCode.V, function() _0x8544.Set(not _0x8544.Get(), false) end)
+_0xBB64(_0x2363,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,78,111,99,108,105,112,32,40,77,41), Enum.KeyCode.M, function() _0xC252.Set(not _0xC252.Get(), false) end)_0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,74,74,83,32,196,144,225,186,167,121,32,84,104,97,110,104,32,78,225,187,153,32,40,65,119,97,107,101,110,105,110,103,41,32,84,225,187,177,32,78,104,225,186,165,110,32,91,71,93,32,82,225,187,147,105,32,91,82,93), true, function(enabled)
+_0x1DE9.AutoRageGR = enabled
+_0x4183()
+end)
+_0xD62B(_0x90DB,string.char(226,154,161,32,82,32,78,104,225,186,165,110,32,50,32,76,225,186,167,110,32,40,75,104,105,32,66,225,186,165,109,32,82,32,47,32,75,195,173,99,104,32,78,225,187,153,41), true, function(enabled)
+_0x1DE9.RPressTwiceMode = enabled
+_0x4183()
+end)
+_0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,78,32,78,104,225,186,165,110,32,49,32,76,225,186,167,110,32,38,32,71,105,225,187,175,32,78,103,117,121,195,170,110,32,40,80,104,195,173,109,32,78,41), true, function(enabled)
+_0x1DE9.NHoldMode = enabled
+if not enabled then
+_0x755C(false)
+end
+_0x4183()
+end)
+_0x9883(_0x90DB,string.char(84,101,115,116,32,196,144,225,186,167,121,32,78,225,187,153,32,74,74,83,32,78,103,97,121,32,40,78,104,225,186,165,110,32,71,32,45,62,32,82,41),string.char(71,32,45,62,32,82), function()
+_0x346D = 0
+_0x04E5()
+end)
+local _0xE3E1 = _0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,65,117,116,111,32,80,108,97,121,32,84,111,195,160,110,32,68,105,225,187,135,110,32,40,84,225,187,177,32,196,144,195,161,110,104,32,43,32,68,195,185,110,103,32,67,104,105,195,170,117,32,43,32,78,104,225,186,165,110,32,82,32,72,225,187,147,105,32,83,105,110,104,41), false, function(enabled)
+_0x1DE9.AutoPlayFull = enabled
+_0x0DCE.TextColor3 = enabled and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(74, 222, 128)
+if enabled then
+_0x661E.Text =string.char(32,32,32,65,117,116,111,80,108,97,121,32,91,80,93,58,32,84,225,187,177,32,196,145,195,161,110,104,32,43,32,120,225,186,163,32,99,104,105,195,170,117,32,43,32,110,104,225,186,165,110,32,82,32,104,225,187,147,105,32,115,105,110,104,33)else
+_0xCF34()
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then
+_0xDF2A.WalkSpeed = 16
+_0xDF2A.AutoRotate = true
+end
+_0x4183()
+end
+end)
+_0x0DCE.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then
+_0xE3E1.Set(not _0xE3E1.Get(), false)
+end
+end)
+_0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,65,117,116,111,32,80,108,97,121,58,32,84,225,187,177,32,68,195,185,110,103,32,67,104,105,195,170,117,32,76,105,195,170,110,32,84,225,187,165,99,32,40,49,32,47,32,50,32,47,32,51,32,47,32,52,32,47,32,71,32,47,32,82,41), true, function(enabled)
+_0x1DE9.AutoPlaySkills = enabled
+if not enabled then
+_0xCF34()
+end
+end)
+_0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,65,117,116,111,32,80,108,97,121,58,32,84,225,187,177,32,72,225,187,147,105,32,83,105,110,104,32,78,104,225,186,165,110,32,82,32,75,104,105,32,67,104,225,186,191,116,32,47,32,67,104,111,195,161,110,103), true, function(enabled)
+_0x1DE9.AutoPlayRespawnR = enabled
+end)
+_0x6B41(_0x90DB,string.char(239,191,189,239,191,189,32,65,117,116,111,32,80,108,97,121,58,32,75,104,111,225,186,163,110,103,32,67,195,161,99,104,32,66,195,161,109,32,196,144,195,161,110,104,32,40,83,116,117,100,115,41), _0x1DE9.AutoPlayOrbitDist, 0.60, 6.00, 0.25, function(newDist)
+_0x1DE9.AutoPlayOrbitDist = newDist
+end)
+local _0x6431 = _0xD62B(_0x90DB,string.char(226,154,161,32,84,101,108,101,45,75,105,108,108,32,196,144,97,32,72,198,176,225,187,155,110,103,32,71,111,106,111,32,40,83,195,161,116,32,49,52,48,32,43,32,68,225,187,171,110,103,32,48,46,50,48,115,32,67,104,225,186,161,121,32,78,104,97,110,104,41), false, function(enabled)
+_0x1DE9.TeleOmniGojo = enabled
+_0x1DE9.TeleOmniSessionId = _0x1DE9.TeleOmniSessionId + 1
+_0x7046 = tick()
+_0x846D.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(56, 239, 255)
+if enabled then
+_0x661E.Text = string.format(string.char(32,32,32,84,101,108,101,71,111,106,111,32,40,37,100,41,58,32,195,129,112,32,115,195,161,116,32,99,225,187,177,99,32,103,225,186,167,110,32,45,62,32,100,225,187,171,110,103,32,37,46,50,102,115,32,99,104,225,186,161,121,32,110,104,97,110,104,33), _0x1DE9.TeleOmniSat, _0x1DE9.TeleOmniPauseDuration)
+else
+_0xCF34()
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then
+_0xDF2A.WalkSpeed = 16
+_0xDF2A.AutoRotate = true
+end
+_0x4183()
+end
+end)
+_0x846D.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then
+_0x6431.Set(not _0x6431.Get(), false)
+end
+end)
+_0x1C6B(_0x90DB,string.char(196,144,225,187,153,32,83,195,161,116,32,84,101,108,101,45,75,105,108,108,32,71,111,106,111,32,40,49,32,45,32,50,53,48,41), _0x1DE9.TeleOmniSat, 1, 250, function(n)
+_0x1DE9.TeleOmniSat = n
+end)
+_0x6B41(_0x90DB,string.char(78,104,225,187,139,112,32,68,225,187,171,110,103,32,84,114,198,176,225,187,155,99,32,75,104,105,32,67,104,225,186,161,121,32,78,104,97,110,104,32,40,71,105,195,162,121,41), _0x1DE9.TeleOmniPauseDuration, 0.05, 1.00, 0.05, function(newPause)
+_0x1DE9.TeleOmniPauseDuration = newPause
+end)
+_0x1C6B(_0x90DB,string.char(84,225,187,145,99,32,196,144,225,187,153,32,66,225,187,169,116,32,84,225,187,145,99,32,83,97,117,32,75,104,105,32,68,225,187,171,110,103,32,40,54,48,32,45,32,51,48,48,41), _0x1DE9.TeleOmniSprintSpeed, 60, 300, function(n)
+_0x1DE9.TeleOmniSprintSpeed = n
+end)
+local _0x7E80 = _0xD62B(_0x90DB,string.char(239,191,189,239,191,189,32,71,225,187,153,112,32,84,225,186,165,116,32,67,225,186,163,32,78,103,198,176,225,187,157,105,32,67,104,198,161,105,32,49,32,67,104,225,187,151,32,43,32,84,225,187,177,32,71,195,162,121,32,68,97,109,101,32,40,80,104,195,173,109,32,56,41), false, function(enabled)
+_0x1DE9.BringAndDamageAll = enabled
+_0xED56.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(232, 121, 249)
+if enabled then
+_0x661E.Text =string.char(32,32,32,71,225,187,153,112,43,68,97,109,101,32,91,56,93,58,32,196,144,97,110,103,32,103,111,109,32,116,111,195,160,110,32,115,101,114,118,101,114,32,38,32,103,195,162,121,32,100,97,109,101,46,46,46)else
+_0x2361()
+_0x4183()
+end
+end)
+_0xED56.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then
+_0x7E80.Set(not _0x7E80.Get(), false)
+end
+end)
+_0x6B41(_0x90DB,string.char(75,104,111,225,186,163,110,103,32,67,195,161,99,104,32,71,111,109,32,84,114,198,176,225,187,155,99,32,77,225,186,183,116,32,40,83,116,117,100,115,41), _0x1DE9.BringFrontDist, 1.50, 14.00, 0.50, function(newDist)
+_0x1DE9.BringFrontDist = newDist
+end)
+_0xD62B(_0x90DB,string.char(75,104,195,179,97,32,67,225,187,169,110,103,32,86,225,187,139,32,84,114,195,173,32,78,103,198,176,225,187,157,105,32,66,225,187,139,32,71,111,109,32,40,67,104,225,187,145,110,103,32,86,196,131,110,103,41), true, function(enabled)
+_0x1DE9.BringLockAnchored = enabled
+if not enabled then
+_0x2361()
+end
+end)
+local _0x5418 = _0xD62B(_0x90DB,string.char(77,225,187,159,32,82,225,187,153,110,103,32,72,105,116,98,111,120,32,84,111,195,160,110,32,83,101,114,118,101,114,32,40,196,144,195,161,110,104,32,68,105,225,187,135,110,32,82,225,187,153,110,103,41), false, function(enabled)
+_0x1DE9.HitboxExpand = enabled
+_0x9EAA(enabled)
+end)
+_0x1C6B(_0x90DB,string.char(75,195,173,99,104,32,84,104,198,176,225,187,155,99,32,72,105,116,98,111,120,32,40,52,32,45,32,54,48,41), _0x1DE9.HitboxSize, 4, 60, function(n)
+_0x1DE9.HitboxSize = n
+if _0x1DE9.HitboxExpand then
+_0x9EAA(true)
+end
+end)
+_0xD62B(_0x90DB,string.char(195,137,112,32,71,195,162,121,32,68,97,109,101,32,77,225,186,161,110,104,32,40,195,129,112,32,84,195,162,109,32,43,32,67,108,105,99,107,32,43,32,82,101,109,111,116,101,41), true, function(enabled)
+_0x1DE9.ForceDamageMode = enabled
+end)
+local _0x118F = _0xD62B(_0x90DB,string.char(65,117,116,111,32,72,225,187,147,105,32,77,195,161,117,32,47,32,68,195,185,110,103,32,196,144,225,187,147,32,84,114,111,110,103,32,84,195,186,105), false, function(enabled)
+_0x1DE9.AutoHealEat = enabled
+_0x91FA.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(134, 239, 172)
+end)
+_0x91FA.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then
+_0x118F.Set(not _0x118F.Get(), false)
+end
+end)
+_0x1C6B(_0x90DB,string.char(78,103,198,176,225,187,161,110,103,32,77,195,161,117,32,84,225,187,177,32,72,225,187,147,105,32,40,37,32,77,97,120,72,80,41), _0x1DE9.HealThresholdPct, 10, 99, function(n)
+_0x1DE9.HealThresholdPct = n
+end)
+_0xD62B(_0x90DB,string.char(65,117,116,111,32,78,104,225,186,183,116,32,196,144,225,187,147,32,47,32,84,198,176,198,161,110,103,32,84,195,161,99,32,81,117,97,110,104,32,78,103,198,176,225,187,157,105), false, function(enabled)
+_0x1DE9.AutoPickupNear = enabled
+end)
+_0x1C6B(_0x90DB,string.char(78,104,225,186,173,112,32,83,225,187,145,32,196,144,225,187,153,32,83,195,161,116,32,71,111,106,111,32,84,104,198,176,225,187,157,110,103,32,40,49,32,45,32,50,53,48,41), _0x1DE9.GojoSat, 1, 250, function(n) _0x1DE9.GojoSat = n end)
+_0x1C6B(_0x90DB,string.char(78,104,225,186,173,112,32,83,225,187,145,32,196,144,225,187,153,32,83,195,161,116,32,75,105,108,108,32,40,49,32,45,32,50,53,48,41), _0x1DE9.KillSat, 1, 250, function(n) _0x1DE9.KillSat = n end)
+local _0xEF11 = _0xD62B(_0x90DB,string.char(65,117,116,111,32,72,225,187,145,32,196,144,101,110,32,40,78,104,225,186,165,110,32,71,32,45,62,32,82,32,78,104,225,186,163,32,78,103,97,121,41), false, function(enabled)
+_0x1DE9.AutoBlackHoleGR = enabled
+_0x1DE9.BlackHoleSessionId = _0x1DE9.BlackHoleSessionId + 1
+local _0x10AD = _0x1DE9.BlackHoleSessionId
+if enabled then
+task.spawn(function()
+while _0x1DE9.AutoBlackHoleGR and (_0x1DE9.BlackHoleSessionId == _0x10AD) and not _0xE4B1 do
+_0x661E.Text =string.char(32,32,32,72,225,187,145,32,196,144,101,110,58,32,71,32,45,62,32,82,46,46,46)_0x8979()
+task.wait(0.85)
+end
+_0xF410(Enum.KeyCode.G)
+_0xF410(Enum.KeyCode.R)
+end)
+else
+_0xF410(Enum.KeyCode.G)
+_0xF410(Enum.KeyCode.R)
+end
+end)
+_0x9883(_0x90DB,string.char(75,195,173,99,104,32,72,225,187,145,32,196,144,101,110,32,49,32,76,225,186,167,110,32,40,71,32,45,62,32,82,41),string.char(71,32,45,62,32,82), function()
+_0x661E.Text =string.char(32,32,32,196,144,195,163,32,107,195,173,99,104,32,71,32,45,62,32,82)_0x8979()
+end)
+local _0x118B = _0xD62B(_0x90DB,string.char(71,111,106,111,32,48,46,50,32,77,97,120,32,40,76,198,176,225,187,155,116,32,78,104,97,110,104,32,43,32,195,137,112,32,68,97,109,101,32,43,32,67,111,109,98,111,41), false, function(enabled)
+_0x1DE9.Gojo02 = enabled
+_0x1DE9.GojoSessionId = _0x1DE9.GojoSessionId + 1
+_0x1E42.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(125, 211, 252)
+if enabled then
+_0x661E.Text =string.char(32,32,32,71,111,106,111,32,48,46,50,32,77,97,120,58,32,196,144,97,110,103,32,108,198,176,225,187,155,116,32,98,195,161,109,32,38,32,195,169,112,32,100,97,109,101,46,46,46)else
+_0xCF34()
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.AutoRotate = true end
+_0x4183()
+end
+end)
+_0xD62B(_0x90DB,string.char(71,111,106,111,32,65,117,116,111,32,83,107,105,108,108,32,40,49,47,50,47,51,47,52,47,71,32,75,104,105,32,196,144,97,110,103,32,66,225,186,173,116,32,71,111,106,111,41), true, function(enabled)
+_0x1DE9.GojoAutoSkill = enabled
+if not enabled then
+_0xCF34()
+end
+end)
+_0x6B41(_0x90DB,string.char(66,195,161,110,32,75,195,173,110,104,32,76,198,176,225,187,155,116,32,71,111,106,111), _0x1DE9.GojoBehindDist, 0.45, 4.50, 0.15, function(newDist) _0x1DE9.GojoBehindDist = newDist end)
+local _0xA815 = _0xD62B(_0x90DB,string.char(75,105,108,108,32,40,80,104,195,173,109,32,89,32,45,32,195,137,112,32,68,97,109,101,32,195,129,112,32,83,195,161,116,32,43,32,84,225,187,177,32,196,144,195,161,110,104,41), false, function(enabled)
+_0x1DE9.KillAll = enabled
+_0x4D1D.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(251, 113, 133)
+if enabled then
+_0x661E.Text =string.char(32,32,32,75,105,108,108,32,40,89,41,58,32,196,144,97,110,103,32,195,169,112,32,103,195,162,121,32,100,97,109,101,46,46,46)task.spawn(_0x8979)
+else
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.AutoRotate = true end
+_0x4183()
+end
+end)
+local _0x4A13 = _0xD62B(_0x90DB,string.char(75,105,108,108,32,65,108,108,32,83,101,114,118,101,114,32,40,80,104,195,173,109,32,78,32,45,32,195,137,112,32,68,97,109,101,32,196,144,225,186,163,111,32,84,111,195,160,110,32,83,101,114,118,101,114,41), false, function(enabled)
+_0x1DE9.KillAllServerAlive = enabled
+_0xBAC6.TextColor3 = enabled and Color3.fromRGB(52, 211, 153) or Color3.fromRGB(250, 204, 21)
+if enabled then
+_0x6573 = 0
+_0x6B5F = nil
+_0x661E.Text =string.char(32,32,32,75,105,108,108,32,65,108,108,32,40,78,41,58,32,196,144,97,110,103,32,195,169,112,32,100,97,109,101,32,196,145,225,186,163,111,32,116,111,195,160,110,32,98,225,187,153,32,115,101,114,118,101,114,46,46,46)else
+_0x6B5F = nil
+local _0xDF2A = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0xDF2A then _0xDF2A.AutoRotate = true end
+_0x4183()
+end
+end)
+_0x6B41(_0x90DB,string.char(84,225,187,145,99,32,196,144,225,187,153,32,196,144,225,186,163,111,32,78,103,198,176,225,187,157,105,32,75,105,108,108,32,65,108,108,32,40,71,105,195,162,121,41), _0x1DE9.KillAllSwitchInterval, 0.10, 1.50, 0.05, function(newInterval)
+_0x1DE9.KillAllSwitchInterval = newInterval
+end)
+_0x1E42.MouseButton1Click:Connect(function() if _0xF013 and not _0xE4B1 then _0x118B.Set(not _0x118B.Get(), false) end end)
+_0x4D1D.MouseButton1Click:Connect(function() if _0xF013 and not _0xE4B1 then _0xA815.Set(not _0xA815.Get(), false) end end)
+_0xBAC6.MouseButton1Click:Connect(function() if _0xF013 and not _0xE4B1 then _0x4A13.Set(not _0x4A13.Get(), false) end end)
+local _0xFAF9 = _0xD62B(_0x90DB,string.char(65,117,116,111,32,80,104,195,173,109,32,76,58,32,71,32,45,62,32,82,32,45,62,32,75,105,108,108,32,40,89,41), true, function(enabled)
+_0x1DE9.AutoLSequence = enabled
+end)
+local _0x0907 = false
+_0x830B.InputBegan:Connect(function(input, gameProcessed)
+if not _0xF013 or _0xE4B1 or input.UserInputType ~= Enum.UserInputType.Keyboard then return end
+if _0x1DE9.RPressTwiceMode and input.KeyCode == Enum.KeyCode.R and not _0x5831 and not gameProcessed then
+_0xC65F()
+end
+if _0x1DE9.NHoldMode and input.KeyCode == Enum.KeyCode.N and not gameProcessed then
+if not _0x1DE9.NHoldActive then
+_0x755C(true)
+_0x661E.Text =string.char(32,32,32,80,104,195,173,109,32,91,78,93,58,32,196,144,97,110,103,32,103,105,225,187,175,32,110,103,117,121,195,170,110,46,46,46)else
+_0x755C(false)
+_0x661E.Text =string.char(32,32,32,80,104,195,173,109,32,91,78,93,58,32,196,144,195,163,32,110,104,225,186,163,32,103,105,225,187,175,46)end
+end
+if input.KeyCode == Enum.KeyCode.P then
+_0xE3E1.Set(not _0xE3E1.Get(), false)
+elseif input.KeyCode == Enum.KeyCode.Eight then
+_0x7E80.Set(not _0x7E80.Get(), false)
+elseif input.KeyCode == Enum.KeyCode.L and _0x1DE9.AutoLSequence and not _0x0907 then
+_0x0907 = true
+task.spawn(function()
+_0x8979()
+task.wait(0.12)
+if not _0xA815.Get() then _0xA815.Set(true, false) end
+_0x0907 = false
+end)
+elseif input.KeyCode == Enum.KeyCode.H then
+task.spawn(_0x8979)
+end
+end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,65,117,116,111,32,80,108,97,121,32,84,111,195,160,110,32,68,105,225,187,135,110,32,40,80,41), Enum.KeyCode.P, function() _0xE3E1.Set(not _0xE3E1.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,71,225,187,153,112,32,43,32,68,97,109,101,32,40,80,104,195,173,109,32,56,41), Enum.KeyCode.Eight, function() _0x7E80.Set(not _0x7E80.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,84,101,108,101,45,75,105,108,108,32,71,111,106,111,32,49,52,48,32,40,75,41), Enum.KeyCode.K, function() _0x6431.Set(not _0x6431.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,71,225,187,153,112,32,78,103,198,176,225,187,157,105,32,67,104,198,161,105,32,43,32,68,97,109,101,32,40,90,41), Enum.KeyCode.Z, function() _0x7E80.Set(not _0x7E80.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,65,117,116,111,32,72,225,187,145,32,196,144,101,110,32,40,72,41), Enum.KeyCode.H, function() _0xEF11.Set(not _0xEF11.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,71,111,106,111,32,40,84,41), Enum.KeyCode.T, function() _0x118B.Set(not _0x118B.Get(), false) end)
+_0xBB64(_0x90DB,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,75,105,108,108,32,40,89,41), Enum.KeyCode.Y, function() _0xA815.Set(not _0xA815.Get(), false) end)local _0x3838 = nil
+local function _0x9EC9()
+local _0xFE8A, _0xCA53, _0xD6B8 = _0x4A40()
+if _0x1DE9.SelectedTargetModel and _0xCA53 and _0xD6B8 and _0xD6B8.Health > 0 then
+return _0x1DE9.SelectedTargetModel, _0xCA53
+end
+local _0x3AEC = _0x2C73.Character
+local _0x8058 = _0x3AEC and _0x3AEC:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xD660 = _0x8058 and _0x8058.Position or _0x5123.CFrame.Position
+local _0x781E, _0xB016 = nil, nil
+local _0x5011 = math.huge
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+local _0x2F86 = plr.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116)) or plr.Character:FindFirstChild(string.char(84,111,114,115,111)) or plr.Character:FindFirstChild(string.char(85,112,112,101,114,84,111,114,115,111))
+if _0x2F86 then
+local _0xCA1C = (_0x2F86.Position - _0xD660).Magnitude
+if _0xCA1C < _0x5011 then
+_0x5011 = _0xCA1C
+_0x781E, _0xB016 = plr.Character, _0x2F86
+end
+end
+end
+end
+return _0x781E, _0xB016
+end
+local _0xA6D5 = _0xD62B(_0x900C,string.char(65,105,109,98,111,116,32,78,103,198,176,225,187,157,105,32,71,225,186,167,110,32,78,104,225,186,165,116), false, function(enabled)
+_0x1DE9.Aimlock = enabled
+if not enabled then _0x3838 = nil end
+end)
+_0xD62B(_0x900C,string.char(75,104,195,179,97,32,67,97,109,101,114,97,32,66,195,161,109,32,77,225,187,165,99,32,84,105,195,170,117,32,67,104,225,187,141,110), true, function(enabled)
+_0x1DE9.LockCamToTarget = enabled
+end)
+_0xBB64(_0x900C,string.char(80,104,195,173,109,32,84,225,186,175,116,32,80,67,58,32,66,225,186,173,116,47,84,225,186,175,116,32,65,105,109,98,111,116), Enum.KeyCode.C, function() _0xA6D5.Set(not _0xA6D5.Get(), false) end)
+local _0x6DF1 = {}
+local function _0x50C8()
+for _0xFE8A, folder in pairs(_0x6DF1) do
+if folder.Highlight then pcall(function() folder.Highlight:Destroy() end) end
+if folder.Billboard then pcall(function() folder.Billboard:Destroy() end) end
+if folder.Box then pcall(function() folder.Box:Destroy() end) end
+if folder.Line then pcall(function() folder.Line:Destroy() end) end
+end
+table.clear(_0x6DF1)
+end
+local function _0x32CB(_0xF06A, p1, p2, thickness, color)
+local _0x353F = p2 - p1
+local _0x4821 = _0x353F.Magnitude
+if _0x4821 < 1 then _0xF06A.Visible = false return end
+_0xF06A.Visible = true
+_0xF06A.Size = UDim2.new(0, _0x4821, 0, thickness or 2)
+_0xF06A.Position = UDim2.new(0, (p1.X + p2.X) * 0.5, 0, (p1.Y + p2.Y) * 0.5)
+_0xF06A.AnchorPoint = Vector2.new(0.5, 0.5)
+_0xF06A.Rotation = math.deg(math.atan2(_0x353F.Y, _0x353F.X))
+_0xF06A.BackgroundColor3 = color
+end
+local _0x5240 = _0xD62B(_0x900C,string.char(70,117,108,108,32,69,83,80,32,40,66,111,120,32,43,32,76,105,110,101,32,43,32,77,195,161,117,32,43,32,84,195,170,110,41), false, function(enabled)
+_0x1DE9.ESP = enabled
+if not enabled then _0x50C8() end
+end)
+_0xD62B(_0x900C,string.char(66,225,186,173,116,47,84,225,186,175,116,32,69,83,80,32,76,105,110,101), true, function(enabled) _0x1DE9.ESPLine = enabled end)
+_0xD62B(_0x900C,string.char(66,225,186,173,116,47,84,225,186,175,116,32,69,83,80,32,66,111,120), true, function(enabled) _0x1DE9.ESPBox = enabled end)local _0xA28F = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xA28F.Size = UDim2.new(1, -4, 0, 28)
+_0xA28F.BackgroundColor3 = Color3.fromRGB(24, 18, 46)
+_0xA28F.Text =string.char(32,32,32,82,97,121,102,105,100,101,108,32,74,74,83,32,82,101,97,100,121,32,226,128,162,32,81,117,195,169,116,32,83,195,186,110,103,32,84,225,187,137,97,32,38,32,66,225,186,163,110,103,32,71,104,105)_0xA28F.TextColor3 = Color3.fromRGB(192, 132, 252)
+_0xA28F.Font = Enum.Font.Code
+_0xA28F.TextSize = 11
+_0xA28F.TextXAlignment = Enum.TextXAlignment.Left
+_0xA28F.ZIndex = 66
+_0xA28F.Parent = _0xEE87
+_0x575A(_0xA28F, 8, 0.2, Color3.fromRGB(168, 85, 247), 0.45, false)
+_0x9883(_0xEE87,string.char(84,195,172,109,32,38,32,68,225,187,139,99,104,32,67,104,117,121,225,187,131,110,32,84,225,187,155,105,32,83,195,186,110,103,32,84,225,187,137,97,32,78,103,97,121),string.char(84,69,76,69,32,83,195,154,78,71), function()
+local _0xFE8A, _0x5A34 = _0x0667()
+_0xA28F.Text =string.char(32,32,32).. tostring(_0x5A34)
+end)
+local _0xB261 = _0xD62B(_0xEE87,string.char(65,117,116,111,32,81,117,195,169,116,32,38,32,84,101,108,101,32,83,195,186,110,103,32,84,225,187,137,97,32,84,114,111,110,103,32,83,101,114,118,101,114), false, function(enabled)
+_0x1DE9.AutoSniperScanTele = enabled
+_0x0688.TextColor3 = enabled and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(52, 211, 153)
+if enabled then
+local _0xFE8A, _0x5A34 = _0x0667()
+_0xA28F.Text =string.char(32,32,32).. tostring(_0x5A34)
+else
+_0xA28F.Text =string.char(32,32,32,196,144,195,163,32,116,225,186,175,116,32,65,117,116,111,32,81,117,195,169,116,32,83,195,186,110,103,32,84,225,187,137,97)end
+end)
+_0x0688.MouseButton1Click:Connect(function()
+if _0xF013 and not _0xE4B1 then
+local _0xFE8A, _0x5A34 = _0x0667()
+_0xA28F.Text =string.char(32,32,32).. tostring(_0x5A34)
+end
+end)
+local _0x772B = _0xD62B(_0xEE87,string.char(66,105,225,186,191,110,32,69,109,111,116,101,32,34,196,144,101,32,100,225,187,141,97,34,32,45,62,32,34,66,225,186,163,110,103,32,103,104,105,34), false, function(enabled)
+_0x1DE9.ReplaceThreatEmote = enabled
+if enabled then
+local _0xE070 = _0x548F()
+_0x05CE(_0x1DE9.SignText)
+_0xA28F.Text = string.format(string.char(32,32,32,196,144,195,163,32,196,145,225,187,149,105,32,37,100,32,195,180,32,34,196,144,101,32,100,225,187,141,97,34,32,45,62,32,34,66,225,186,163,110,103,32,103,104,105,34,33), _0xE070)
+else
+_0x6B69()
+_0xA28F.Text =string.char(32,32,32,196,144,195,163,32,116,225,186,175,116,32,98,105,225,186,191,110,32,196,145,225,187,149,105,32,69,109,111,116,101,32,66,225,186,163,110,103,32,103,104,105)end
+end)
+_0x6E30(_0xEE87,string.char(67,104,225,187,175,32,84,114,195,170,110,32,66,225,186,163,110,103,32,71,104,105,58), _0x1DE9.SignText, function(newText)
+_0x1DE9.SignText = newText
+if _0x1DE9.ReplaceThreatEmote then
+_0x05CE(_0x1DE9.SignText)
+end
+end)
+_0x9883(_0xEE87,string.char(196,144,225,187,149,105,32,78,103,97,121,32,34,196,144,101,32,100,225,187,141,97,34,32,45,62,32,34,66,225,186,163,110,103,32,103,104,105,34,32,43,32,71,105,198,161,32,66,225,186,163,110,103),string.char(196,144,225,187,148,73,32,78,71,65,89), function()
+_0x1DE9.ReplaceThreatEmote = true
+_0x772B.Set(true, true)
+local _0xE070 = _0x548F()
+_0x05CE(_0x1DE9.SignText)
+_0xA28F.Text = string.format(string.char(32,32,32,196,144,195,163,32,196,145,225,187,149,105,32,37,100,32,109,225,187,165,99,32,38,32,103,105,198,161,32,66,225,186,163,110,103,32,103,104,105,33), _0xE070)
+end)
+_0x9883(_0xEE87,string.char(67,225,186,165,116,32,66,225,186,163,110,103,32,71,104,105,32,38,32,68,225,187,171,110,103,32,80,111,115,101),string.char(67,225,186,164,84,32,66,225,186,162,78,71), function()
+_0x6B69()
+pcall(function()
+local _0xEC56 = _0x2C73.Character
+local _0x784B = _0x2C73:FindFirstChild(string.char(66,97,99,107,112,97,99,107))
+local _0xD79D = _0xEC56 and _0xEC56:FindFirstChild(string.char(66,225,186,163,110,103,32,103,104,105))
+local _0x5CAD = _0x784B and _0x784B:FindFirstChild(string.char(66,225,186,163,110,103,32,103,104,105))
+if _0xD79D then _0xD79D:Destroy() end
+if _0x5CAD then _0x5CAD:Destroy() end
+end)
+_0xA28F.Text =string.char(32,32,32,196,144,195,163,32,99,225,186,165,116,32,66,225,186,163,110,103,32,103,104,105)end)local _0xBDEF = _0x9883(_0xEA44,string.char(76,195,160,109,32,77,225,187,155,105,32,68,97,110,104,32,83,195,161,99,104,32,78,103,198,176,225,187,157,105,32,67,104,198,161,105),string.char(82,69,70,82,69,83,72), function() end)
+local function _0xC499()
+_0x1DE9.BypassRunning = false
+_0x1DE9.FlyActive = false
+_0x1DE9.NoclipActive = false
+_0x1DE9.SpeedActive = false
+_0x1DE9.SpinActive = false
+_0x1DE9.AutoDodgeLowHP = false
+_0x1DE9.AutoHealEat = false
+_0x1DE9.AutoPickupNear = false
+_0x1DE9.AutoPlayFull = false
+_0x1DE9.TeleOmniGojo = false
+_0x1DE9.TeleOmniSessionId = _0x1DE9.TeleOmniSessionId + 1
+_0x1DE9.BringAndDamageAll = false
+_0x1DE9.HitboxExpand = false
+_0x1DE9.Gojo02 = false
+_0x1DE9.GojoSessionId = _0x1DE9.GojoSessionId + 1
+_0x1DE9.KillAll = false
+_0x1DE9.KillAllServerAlive = false
+_0x1DE9.AutoBlackHoleGR = false
+_0x1DE9.BlackHoleSessionId = _0x1DE9.BlackHoleSessionId + 1
+_0x1DE9.Aimlock = false
+_0x1DE9.ESP = false
+_0x1DE9.ReplaceThreatEmote = false
+_0x1DE9.AutoSniperScanTele = false
+_0x1DE9.SelectedTargetModel = nil
+_0x1DE9.SelectedTargetLabel = nil
+_0x3838 = nil
+_0x6B5F = nil
+_0x755C(false)
+_0x2361()
+_0x9EAA(false)
+_0xCF34()
+_0x6B69()
+_0xF410(Enum.KeyCode.G)
+_0xF410(Enum.KeyCode.R)
+_0xF410(Enum.KeyCode.W)
+_0x50C8()
+for _0xFE8A, t in ipairs(_0x097A) do
+t.Set(t.Default, true)
+end
+pcall(function()
+local _0xEC56 = _0x2C73.Character
+local _0xDF2A = _0xEC56 and _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x2F86 = _0xEC56 and _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+if _0xDF2A then
+_0xDF2A.WalkSpeed = 16
+_0xDF2A.AutoRotate = true
+end
+if _0x2F86 then
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+end
+end)
+_0x4183()
+_0x661E.Text =string.char(32,32,32,196,144,195,163,32,196,145,225,186,183,116,32,108,225,186,161,105,32,116,111,195,160,110,32,98,225,187,153,32,99,104,225,187,169,99,32,110,196,131,110,103,33)end
+local function _0xA563()
+_0xE4B1 = true
+_0xF013 = false
+_0xC499()
+pcall(function() _0x2898:Destroy() end)
+pcall(function() _0x0401:Destroy() end)
+_0x2D55()
+end
+_0x9883(_0xEA44,string.char(196,144,225,186,183,116,32,76,225,186,161,105,32,84,111,195,160,110,32,66,225,187,153,32,67,104,225,187,169,99,32,78,196,131,110,103),string.char(82,69,83,69,84), function()
+_0xC499()
+RebuildPlayerList()
+end)
+_0x9883(_0xEA44,string.char(88,195,179,97,32,77,101,110,117,32,38,32,68,225,187,171,110,103,32,83,99,114,105,112,116),string.char(88,195,147,65,32,77,69,78,85), function()
+_0xA563()
+end)
+local function _0x473B(displayText, targetModel)
+local _0x866A = (_0x1DE9.SelectedTargetModel == targetModel)
+local _0xE489 = Instance.new(string.char(84,101,120,116,66,117,116,116,111,110))
+_0xE489.Size = UDim2.new(1, -6, 0, 34)
+_0xE489.BackgroundColor3 = _0x866A and Color3.fromRGB(124, 58, 237) or Color3.fromRGB(20, 25, 44)
+_0xE489.BorderSizePixel = 0
+_0xE489.Text =string.char(32,32,32).. displayText .. (_0x866A andstring.char(32,32,91,196,144,65,78,71,32,75,72,195,147,65,93)or"")
+_0xE489.TextColor3 = _0x866A and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(248, 250, 252)
+_0xE489.Font = Enum.Font.GothamSemibold
+_0xE489.TextSize = 12
+_0xE489.TextXAlignment = Enum.TextXAlignment.Left
+_0xE489.ZIndex = 68
+_0xE489.Parent = _0xEA44
+_0x575A(_0xE489, 9, _0x866A and 0.14 or 0.28, _0x866A and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(56, 189, 248), 0.45, false)
+_0xE489.MouseButton1Click:Connect(function()
+_0x1DE9.SelectedTargetModel = targetModel
+_0x1DE9.SelectedTargetLabel = displayText
+_0x661E.Text =string.char(32,32,32,84,97,114,103,101,116,58,32).. displayText
+RebuildPlayerList()
+end)
+end
+function RebuildPlayerList()
+if _0xE4B1 then return end
+pcall(function()
+for _0xFE8A, child in ipairs(_0xEA44:GetChildren()) do
+if child:IsA(string.char(84,101,120,116,66,117,116,116,111,110)) and child ~= _0xBDEF then
+local _0xE69A = tostring(child.Text or"")
+if not string.find(_0xE69A,string.char(196,144,225,186,183,116,32,76,225,186,161,105,32,84,111,195,160,110,32,66,225,187,153,32,67,104,225,187,169,99,32,78,196,131,110,103), 1, true) and not string.find(_0xE69A,string.char(88,195,179,97,32,77,101,110,117), 1, true) then
+child:Destroy()
+end
+end
+end
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+_0x473B(plr.DisplayName ..string.char(32,40,64).. plr.Name ..string.char(41), plr.Character)
+end
+end
+end)
+end
+_0xBDEF.MouseButton1Click:Connect(RebuildPlayerList)
+_0x9B36.PlayerAdded:Connect(RebuildPlayerList)
+_0x9B36.PlayerRemoving:Connect(function(plr)
+if _0xE4B1 then return end
+if plr.Character and _0x1DE9.SelectedTargetModel == plr.Character then
+_0x1DE9.SelectedTargetModel = nil
+_0x1DE9.SelectedTargetLabel = nil
+end
+if _0x6B5F == plr then
+_0x6B5F = nil
+end
+if _0x6DF1[plr] then
+for _0xFE8A, inst in pairs(_0x6DF1[plr]) do
+if typeof(inst) ==string.char(73,110,115,116,97,110,99,101)then pcall(function() inst:Destroy() end) end
+end
+_0x6DF1[plr] = nil
+end
+RebuildPlayerList()
+end)
+_0x2C73.CharacterAdded:Connect(function(newChar)
+if _0xE4B1 or not _0x1DE9.ReturnOnRespawn or not _0xE78E then return end
+task.spawn(function()
+local _0x2F86 = newChar:WaitForChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116), 8)
+local _0xDF2A = newChar:WaitForChild(string.char(72,117,109,97,110,111,105,100), 8)
+if _0x2F86 and _0xDF2A then
+task.wait(0.25)
+pcall(function()
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.CFrame = _0xE78E + Vector3.new(0, 2.5, 0)
+end)
+end
+end)
+end)
+_0x0914.MouseButton1Click:Connect(function()
+_0xE6AA()
+_0x134D.Text =string.char(196,144,195,163,32,99,111,112,121,32,108,105,110,107,52,115,117,98,58,32).. _0xB278
+_0x134D.TextColor3 = Color3.fromRGB(125, 211, 252)
+end)
+local function _0xDAF5()
+local _0xEC0F = tostring(_0xFF34.Text or""):gsub(string.char(94,37,115,42,40,46,45,41,37,115,42,36),string.char(37,49))
+if _0x96FB()[_0xEC0F] then
+_0xF013 = true
+_0xED0A.Visible = false
+_0xE499.Visible = true
+for _0xFE8A, btn in ipairs(_0x6120) do
+btn.Visible = _0x1DE9.ShowExtraFloats
+end
+_0x4BFD.Visible = true
+task.spawn(RebuildPlayerList)
+else
+_0x134D.Text =string.char(75,101,121,32,115,97,105,33,32,75,105,225,187,131,109,32,116,114,97,32,108,225,186,161,105,32,65,80,73,32,75,101,121,32,104,111,225,186,183,99,32,107,101,121,32,104,195,180,109,32,110,97,121,46)_0x134D.TextColor3 = Color3.fromRGB(248, 113, 113)
+end
+end
+_0x1589.MouseButton1Click:Connect(_0xDAF5)
+_0xFF34.FocusLost:Connect(function(enterPressed) if enterPressed then _0xDAF5() end end)local _0x1935 = 0
+local _0xDFE4 = 0
+local _0x2348 = 0
+local _0x534C = 0
+local _0x2307 = 0
+local _0x4CD3 = 0
+local _0x065B = 0
+local _0xD52C = 0
+local _0x095B = {
+Enum.KeyCode.One,
+Enum.KeyCode.Two,
+Enum.KeyCode.Three,
+Enum.KeyCode.Four,
+Enum.KeyCode.G,
+Enum.KeyCode.R
+}
+_0x0EB9.Heartbeat:Connect(function(_0xDE6A)
+if _0xE4B1 then return end
+pcall(function()
+_0xD52C = (_0xD52C + (_0xDE6A * 75)) % 360
+for _0xFE8A, g in ipairs(_0x75DA) do
+if g and g.Parent then
+g.Rotation = _0xD52C
+end
+end
+end)
+if not _0xF013 then return end
+pcall(function()
+if _0x1DE9.NHoldMode and _0x1DE9.NHoldActive then
+_0xC872(Enum.KeyCode.N)
+end
+if _0x1DE9.AutoRageGR and (tick() - _0x065B) >= 0.30 then
+_0x065B = tick()
+if _0x40C1() then
+_0x04E5()
+end
+end
+if _0x1DE9.ReplaceThreatEmote and (tick() - _0xDFE4) >= 0.4 then
+_0xDFE4 = tick()
+_0x548F()
+end
+if _0x1DE9.HitboxExpand and (tick() - _0x4CD3) >= 0.8 then
+_0x4CD3 = tick()
+_0x9EAA(true)
+end
+if _0x1DE9.AutoSniperScanTele and (tick() - _0x2348) >= 0.6 then
+_0x2348 = tick()
+local _0xEC56 = _0x2C73.Character
+local _0xC92E = false
+if _0xEC56 then
+for _0xFE8A, t in ipairs(_0xEC56:GetChildren()) do
+if t:IsA(string.char(84,111,111,108)) and _0xA493(t.Name) then
+_0xC92E = true
+break
+end
+end
+end
+if not _0xC92E then
+local _0xB25C, _0x5A34 = _0x0667()
+if _0xB25C then
+_0xA28F.Text =string.char(32,32,32).. tostring(_0x5A34)
+end
+end
+end
+local _0xEC56 = _0x2C73.Character
+local _0xDF2A = _0xEC56 and _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+local _0x2F86 = _0xEC56 and _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xD069 = (not _0xEC56) or (not _0xDF2A) or (_0xDF2A.Health <= 0) or (_0xDF2A:GetState() == Enum.HumanoidStateType.Dead)
+if _0xD069 and _0x1DE9.AutoPlayFull and _0x1DE9.AutoPlayRespawnR then
+if (tick() - _0x7B63) >= 0.65 then
+_0x7B63 = tick()
+_0x661E.Text =string.char(32,32,32,65,117,116,111,80,108,97,121,32,91,80,93,58,32,84,225,187,177,32,104,225,187,147,105,32,115,105,110,104,46,46,46)task.spawn(function()
+if _0x1DE9.RPressTwiceMode then
+_0xC65F()
+else
+_0x598E(Enum.KeyCode.R)
+end
+end)
+end
+end
+if not _0xEC56 or not _0x2F86 then return end
+if not _0xD069 then
+_0x62AF = _0x2F86.Position
+if _0x2F86.Position.Y > -150 then
+_0xE78E = _0x2F86.CFrame
+end
+end
+if _0x1DE9.AutoHealEat and _0xDF2A and _0xDF2A.Health > 0 and (tick() - _0x534C) >= 1.2 then
+_0x534C = tick()
+local _0xEDE0 = (_0xDF2A.Health / math.max(_0xDF2A.MaxHealth, 1)) * 100
+if _0xEDE0 <= (_0x1DE9.HealThresholdPct or 70) then
+_0x9BE1()
+end
+end
+if _0x1DE9.AutoPickupNear and _0xDF2A and _0xDF2A.Health > 0 and (tick() - _0x2307) >= 0.45 then
+_0x2307 = tick()
+_0xB736(18)
+end
+if _0xD069 and _0x1DE9.DeadFlyActive and (_0x1DE9.FlyActive or _0x62AF) then
+local _0x9500 = (_0x2F86.Position.Magnitude > 5 and _0x2F86.Position) or _0x62AF
+local _0xFF59 = Vector3.zero
+if _0xDF2A and _0xDF2A.MoveDirection.Magnitude > 0.05 then
+local _0x8101 = Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z)
+local _0x26CE = Vector3.new(_0x5123.CFrame.RightVector.X, 0, _0x5123.CFrame.RightVector.Z)
+if _0x8101.Magnitude > 0 then _0x8101 = _0x8101.Unit end
+if _0x26CE.Magnitude > 0 then _0x26CE = _0x26CE.Unit end
+local _0xD4FD = _0x2F86.CFrame:VectorToObjectSpace(_0xDF2A.MoveDirection)
+_0xFF59 = (_0x8101 * (-_0xD4FD.Z)) + (_0x26CE * _0xD4FD.X)
+end
+if _0x830B:IsKeyDown(Enum.KeyCode.W) then
+_0xFF59 = _0x5123.CFrame.LookVector
+elseif _0x830B:IsKeyDown(Enum.KeyCode.S) then
+_0xFF59 = -_0x5123.CFrame.LookVector
+end
+if _0x830B:IsKeyDown(Enum.KeyCode.Space) then
+_0xFF59 = _0xFF59 + Vector3.new(0, 1, 0)
+elseif _0x830B:IsKeyDown(Enum.KeyCode.LeftControl) then
+_0xFF59 = _0xFF59 + Vector3.new(0, -1, 0)
+end
+if _0xFF59.Magnitude > 0 then
+_0xFF59 = _0xFF59.Unit * _0xA247
+end
+local _0xEC03 = _0x9500 + (_0xFF59 * _0xDE6A)
+_0x62AF = _0xEC03
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = _0xFF59
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+_0x2F86.CFrame = CFrame.new(_0xEC03, _0xEC03 + Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z))
+return
+end
+if not _0xDF2A or _0xDF2A.Health <= 0 then return end
+if _0x1DE9.AntiKnockback then
+_0xDF2A.PlatformStand = false
+_0xDF2A.Sit = false
+if _0x2F86.AssemblyAngularVelocity.Magnitude > 12 then
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+end
+end
+if _0x1DE9.AutoPlayFull then
+if _0x1DE9.AutoPlayRespawnR and (_0xDF2A.PlatformStand or _0xDF2A.Sit) and (tick() - _0x7B63) >= 0.85 then
+_0x7B63 = tick()
+task.spawn(function()
+if _0x1DE9.RPressTwiceMode then _0xC65F() else _0x598E(Enum.KeyCode.R) end
+end)
+end
+local _0x8644, _0xF0FF, _0xCABF = _0x218F()
+if _0xF0FF and _0xCABF and _0xCABF.Health > 0 then
+_0xDF2A.AutoRotate = false
+local _0xF267 = math.clamp(tonumber(_0x1DE9.AutoPlayOrbitDist) or 1.65, 0.50, 8.0)
+_0xC826 = (_0xC826 + (_0xDE6A * 7.5)) % (math.pi * 2)
+local _0xFF09 = _0xF0FF.Position + Vector3.new(math.cos(_0xC826) * _0xF267, 0.1, math.sin(_0xC826) * _0xF267)
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.CFrame = CFrame.new(_0xFF09, _0xF0FF.Position)
+_0x9CBF(_0x1DE9.AutoPlaySat, _0x8644, _0xF0FF, _0xCABF)
+if _0x1DE9.AutoPlaySkills and (tick() - _0xAD23) >= (_0x1DE9.AutoPlaySkillDelay or 0.42) then
+_0xAD23 = tick()
+local _0xE331 = _0x095B[_0x8C1B]
+_0x8C1B = (_0x8C1B % #_0x095B) + 1
+task.spawn(function()
+if _0xE331 == Enum.KeyCode.R and _0x1DE9.RPressTwiceMode then
+_0xC65F()
+else
+_0x598E(_0xE331)
+end
+end)
+end
+_0x661E.Text = string.format(string.char(32,32,32,65,117,116,111,80,108,97,121,32,91,80,93,58,32,196,144,97,110,103,32,196,145,195,161,110,104,32,37,115,32,40,37,100,32,72,80,41), _0x8644.Name, math.floor(_0xCABF.Health))
+else
+_0xDF2A.AutoRotate = true
+_0x661E.Text =string.char(32,32,32,65,117,116,111,80,108,97,121,32,91,80,93,58,32,196,144,97,110,103,32,116,195,172,109,32,109,225,187,165,99,32,116,105,195,170,117,46,46,46)end
+return
+end
+if _0x1DE9.TeleOmniGojo then
+local _0x8644, _0xF0FF, _0xCABF = _0x218F()
+local _0x39A5 = _0x1DE9.TeleOmniAttackWindow or 0.35
+local _0x65DD = _0x1DE9.TeleOmniPauseDuration or 0.20
+local _0x13E7 = _0x1DE9.TeleOmniSprintDuration or 0.45
+local _0xE5F0 = _0x39A5 + _0x65DD + _0x13E7
+local _0xF9CA = (tick() - _0x7046) % _0xE5F0
+if _0xF9CA < _0x39A5 then
+if _0xF0FF and _0xCABF and _0xCABF.Health > 0 then
+_0xBE83(_0xEC56, _0x2F86, _0xDF2A, _0xF0FF, _0xDE6A)
+_0x9CBF(_0x1DE9.TeleOmniSat, _0x8644, _0xF0FF, _0xCABF)
+if _0x1DE9.GojoAutoSkill and (tick() - _0xC123) >= 0.48 then
+_0xC123 = tick()
+local _0xC19E = _0x1DE9.GojoSessionId
+task.spawn(function()
+_0xBF25(Enum.KeyCode.One, _0xC19E)
+_0xBF25(Enum.KeyCode.Two, _0xC19E)
+_0xBF25(Enum.KeyCode.Three, _0xC19E)
+_0xBF25(Enum.KeyCode.Four, _0xC19E)
+_0xBF25(Enum.KeyCode.G, _0xC19E)
+end)
+end
+_0x661E.Text = string.format(string.char(32,32,32,84,101,108,101,71,111,106,111,32,91,37,100,93,58,32,195,137,112,32,99,225,187,177,99,32,103,225,186,167,110,32,37,115,32,40,37,100,32,72,80,41), _0x1DE9.TeleOmniSat, _0x8644.Name, math.floor(_0xCABF.Health))
+else
+_0xDF2A.AutoRotate = true
+_0x661E.Text =string.char(32,32,32,84,101,108,101,71,111,106,111,58,32,196,144,97,110,103,32,113,117,195,169,116,32,109,225,187,165,99,32,116,105,195,170,117,32,120,117,110,103,32,113,117,97,110,104,46,46,46)end
+elseif _0xF9CA < (_0x39A5 + _0x65DD) then
+_0xDF2A.AutoRotate = true
+_0xDF2A.WalkSpeed = 16
+_0x2F86.AssemblyLinearVelocity = Vector3.new(0, _0x2F86.AssemblyLinearVelocity.Y, 0)
+_0x661E.Text = string.format(string.char(32,32,32,84,101,108,101,71,111,106,111,58,32,68,225,187,171,110,103,32,110,104,225,187,139,112,32,37,46,50,102,115,32,45,62,32,99,104,225,186,161,121,32,110,104,97,110,104,33), _0x65DD)
+else
+_0xDF2A.AutoRotate = true
+local _0x1ADF = _0x1DE9.TeleOmniSprintSpeed or 185
+_0xDF2A.WalkSpeed = _0x1ADF
+local _0x4C1E = _0xDF2A.MoveDirection
+if _0x4C1E.Magnitude < 0.05 then
+if _0xF0FF then
+local _0x2D72 = Vector3.new(-(_0xF0FF.Position.Z - _0x2F86.Position.Z), 0, (_0xF0FF.Position.X - _0x2F86.Position.X))
+if _0x2D72.Magnitude > 0.05 then _0x4C1E = _0x2D72.Unit end
+end
+if _0x4C1E.Magnitude < 0.05 then
+local _0x6D93 = Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z)
+_0x4C1E = _0x6D93.Magnitude > 0.05 and _0x6D93.Unit or _0x2F86.CFrame.LookVector
+end
+else
+_0x4C1E = Vector3.new(_0x4C1E.X, 0, _0x4C1E.Z).Unit
+end
+_0x2F86.AssemblyLinearVelocity = Vector3.new(_0x4C1E.X * _0x1ADF, _0x2F86.AssemblyLinearVelocity.Y, _0x4C1E.Z * _0x1ADF)
+_0x2F86.CFrame = CFrame.new(_0x2F86.Position, _0x2F86.Position + _0x4C1E)
+_0x661E.Text = string.format(string.char(32,32,32,84,101,108,101,71,111,106,111,58,32,196,144,97,110,103,32,98,225,187,169,116,32,116,225,187,145,99,32,99,104,225,186,161,121,32,110,104,97,110,104,32,40,37,100,32,83,112,101,101,100,41,33), _0x1ADF)
+end
+return
+end
+if _0x1DE9.BringAndDamageAll then
+local _0xE070 = _0x3D9C(_0xEC56, _0x2F86, _0xDF2A)
+_0x661E.Text = string.format(string.char(32,32,32,71,225,187,153,112,43,68,97,109,101,32,91,56,93,58,32,196,144,97,110,103,32,103,111,109,32,38,32,196,145,195,161,110,104,32,37,100,32,110,103,198,176,225,187,157,105,33), _0xE070)
+return
+end
+if _0x1DE9.AutoDodgeLowHP and (_0xDF2A.Health / math.max(_0xDF2A.MaxHealth, 1)) < 0.35 then
+local _0xFE8A, _0xF0FF = _0x218F()
+if _0xF0FF then
+_0x0567 = (_0x0567 + (_0xDE6A * 12)) % (math.pi * 2)
+local _0xE04F = _0xF0FF.Position + Vector3.new(math.cos(_0x0567) * 14, 2.5, math.sin(_0x0567) * 14)
+_0x2F86.AssemblyLinearVelocity = Vector3.zero
+_0x2F86.CFrame = CFrame.new(_0xE04F, _0xF0FF.Position)
+return
+end
+end
+if _0x1DE9.KillAllServerAlive then
+local _0xE730, _0xF0FF, _0xCABF, _0x5720 = _0xBAA9()
+if _0xE730 and _0xF0FF and _0xCABF and _0xE4C0(_0xE730) then
+_0xE69E(_0xEC56, _0x2F86, _0xDF2A, _0xF0FF, _0xDE6A, true)
+_0x9CBF(_0x1DE9.KillSat, _0xE730, _0xF0FF, _0xCABF)
+if _0x6B5F then
+_0x661E.Text = string.format(string.char(32,32,32,75,105,108,108,32,65,108,108,32,40,78,41,32,91,37,100,47,37,100,93,58,32,37,115,32,40,37,100,32,72,80,41), math.min(_0x1E00, _0x5720), _0x5720, _0x6B5F.DisplayName, math.floor(_0xCABF.Health))
+end
+else
+_0xDF2A.AutoRotate = true
+_0x661E.Text =string.char(32,32,32,75,105,108,108,32,65,108,108,32,40,78,41,58,32,75,104,195,180,110,103,32,99,195,178,110,32,110,103,198,176,225,187,157,105,32,115,225,187,145,110,103,46,46,46)end
+return
+end
+if _0x1DE9.KillAll then
+local _0x8644, _0xF0FF, _0xCABF = _0x218F()
+if _0xF0FF and _0xCABF and _0xCABF.Health > 0 then
+_0xE69E(_0xEC56, _0x2F86, _0xDF2A, _0xF0FF, _0xDE6A, true)
+_0x9CBF(_0x1DE9.KillSat, _0x8644, _0xF0FF, _0xCABF)
+else
+_0xDF2A.AutoRotate = true
+end
+return
+end
+if _0x1DE9.Gojo02 then
+local _0xFD05 = _0x1DE9.GojoSessionId
+local _0x8644, _0xF0FF, _0xCABF = _0x218F()
+if _0xF0FF and _0xCABF and _0xCABF.Health > 0 then
+_0xE69E(_0xEC56, _0x2F86, _0xDF2A, _0xF0FF, _0xDE6A, false)
+_0x9CBF(math.max(_0x1DE9.GojoSat, 80), _0x8644, _0xF0FF, _0xCABF)
+if _0x1DE9.GojoAutoSkill and (tick() - _0x7571) >= 0.55 then
+_0x7571 = tick()
+task.spawn(function()
+_0xBF25(Enum.KeyCode.One, _0xFD05)
+_0xBF25(Enum.KeyCode.Two, _0xFD05)
+_0xBF25(Enum.KeyCode.Three, _0xFD05)
+_0xBF25(Enum.KeyCode.Four, _0xFD05)
+_0xBF25(Enum.KeyCode.G, _0xFD05)
+end)
+end
+_0x661E.Text = string.format(string.char(32,32,32,71,111,106,111,32,48,46,50,32,77,97,120,58,32,37,115,32,40,37,100,32,72,80,41), _0x8644.Name, math.floor(_0xCABF.Health))
+else
+_0xDF2A.AutoRotate = true
+_0x661E.Text =string.char(32,32,32,71,111,106,111,32,48,46,50,32,77,97,120,58,32,196,144,97,110,103,32,116,195,172,109,32,109,225,187,165,99,32,116,105,195,170,117,46,46,46)end
+return
+end
+if _0x1DE9.FlyActive then
+local _0xFF59 = Vector3.zero
+if _0xDF2A.MoveDirection.Magnitude > 0.05 then
+local _0x8101 = Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z)
+local _0x26CE = Vector3.new(_0x5123.CFrame.RightVector.X, 0, _0x5123.CFrame.RightVector.Z)
+if _0x8101.Magnitude > 0 then _0x8101 = _0x8101.Unit end
+if _0x26CE.Magnitude > 0 then _0x26CE = _0x26CE.Unit end
+local _0xD4FD = _0x2F86.CFrame:VectorToObjectSpace(_0xDF2A.MoveDirection)
+_0xFF59 = (_0x8101 * (-_0xD4FD.Z)) + (_0x26CE * _0xD4FD.X)
+end
+if _0x830B:IsKeyDown(Enum.KeyCode.W) then _0xFF59 = _0x5123.CFrame.LookVector
+elseif _0x830B:IsKeyDown(Enum.KeyCode.S) then _0xFF59 = -_0x5123.CFrame.LookVector end
+if _0x830B:IsKeyDown(Enum.KeyCode.Space) then _0xFF59 = _0xFF59 + Vector3.new(0, 1, 0)
+elseif _0x830B:IsKeyDown(Enum.KeyCode.LeftControl) then _0xFF59 = _0xFF59 + Vector3.new(0, -1, 0) end
+if _0xFF59.Magnitude > 0 then _0xFF59 = _0xFF59.Unit * _0xA247 end
+_0x2F86.Anchored = false
+_0x2F86.AssemblyLinearVelocity = _0xFF59
+_0x2F86.AssemblyAngularVelocity = Vector3.zero
+local _0xEC03 = _0x2F86.Position + (_0xFF59 * _0xDE6A)
+_0x62AF = _0xEC03
+_0x2F86.CFrame = CFrame.new(_0xEC03, _0xEC03 + Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z))
+elseif _0x1DE9.SpeedActive then
+_0xDF2A.WalkSpeed = _0x1DE9.WSprintSpeed
+local _0x2BB7 = _0x830B:IsKeyDown(Enum.KeyCode.W)
+local _0x1F58 = Vector3.new(_0x5123.CFrame.LookVector.X, 0, _0x5123.CFrame.LookVector.Z)
+if _0x1F58.Magnitude > 0.05 then _0x1F58 = _0x1F58.Unit else _0x1F58 = _0x2F86.CFrame.LookVector end
+local _0xB744 = _0x2BB7 and _0x1F58 or (_0xDF2A.MoveDirection.Magnitude > 0.05 and Vector3.new(_0xDF2A.MoveDirection.X, 0, _0xDF2A.MoveDirection.Z).Unit or Vector3.zero)
+if _0xB744.Magnitude > 0.05 then
+_0x2F86.AssemblyLinearVelocity = Vector3.new(_0xB744.X * _0x1DE9.WSprintSpeed, _0x2F86.AssemblyLinearVelocity.Y, _0xB744.Z * _0x1DE9.WSprintSpeed)
+if _0x1DE9.FastWTele and _0x2BB7 and (tick() - _0x1935) >= 0.08 then
+_0x1935 = tick()
+local _0xEC03 = _0x2F86.Position + (_0xB744 * _0x1DE9.TeleStepDist)
+_0x2F86.CFrame = CFrame.new(_0xEC03, _0xEC03 + _0xB744)
+end
+end
+end
+if _0x1DE9.SpinActive then
+_0xDF2A.AutoRotate = false
+_0x919A = (_0x919A + (_0xDE6A * _0xA05A)) % (math.pi * 2)
+_0x2F86.CFrame = CFrame.new(_0x2F86.Position) * CFrame.Angles(0, _0x919A, 0)
+end
+if _0x1DE9.NoclipActive then
+for _0xFE8A, part in ipairs(_0xEC56:GetDescendants()) do
+if part:IsA(string.char(66,97,115,101,80,97,114,116)) then part.CanCollide = false end
+end
+end
+end)
+end)
+_0x0EB9.RenderStepped:Connect(function()
+if not _0xF013 or _0xE4B1 then return end
+pcall(function()
+local _0xFE8A, _0xCA53 = _0x4A40()
+if _0x1DE9.LockCamToTarget and _0xCA53 and not _0x1DE9.Aimlock then
+local _0x5173 = _0x5123.CFrame.Position
+_0x5123.CFrame = _0x5123.CFrame:Lerp(CFrame.new(_0x5173, _0xCA53.Position + Vector3.new(0, 1.1, 0)), 0.25)
+end
+if _0x1DE9.Aimlock then
+local _0xE730, _0x3434 = _0x9EC9()
+_0x3838 = _0xE730
+if _0x3434 then
+local _0x5173 = _0x5123.CFrame.Position
+local _0x5AFB = _0x3434.Position + Vector3.new(0, 1.2, 0)
+_0x5123.CFrame = _0x5123.CFrame:Lerp(CFrame.new(_0x5173, _0x5AFB), 0.42)
+local _0x8058 = _0x2C73.Character and _0x2C73.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xAB7F = _0x2C73.Character and _0x2C73.Character:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0x8058 and _0xAB7F and _0xAB7F.Health > 0 and not _0x1DE9.AutoPlayFull and not _0x1DE9.TeleOmniGojo and not _0x1DE9.BringAndDamageAll and not _0x1DE9.Gojo02 and not _0x1DE9.KillAll and not _0x1DE9.KillAllServerAlive and not _0x1DE9.FlyActive and not _0x1DE9.SpinActive then
+_0x8058.CFrame = CFrame.new(_0x8058.Position, Vector3.new(_0x3434.Position.X, _0x8058.Position.Y, _0x3434.Position.Z))
+end
+end
+end
+if _0x1DE9.ESP then
+local _0x8058 = _0x2C73.Character and _0x2C73.Character:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0x2D50 = _0x5123.ViewportSize
+local _0x0AEA = Vector2.new(_0x2D50.X * 0.5, _0x2D50.Y * 0.96)
+for _0xFE8A, plr in ipairs(_0x9B36:GetPlayers()) do
+if plr ~= _0x2C73 and _0xE4C0(plr.Character) then
+local _0xEC56 = plr.Character
+local _0x2F86 = _0xEC56:FindFirstChild(string.char(72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116))
+local _0xF066 = _0xEC56:FindFirstChild(string.char(72,101,97,100))
+local _0xDF2A = _0xEC56:FindFirstChildOfClass(string.char(72,117,109,97,110,111,105,100))
+if _0x2F86 and _0xF066 and _0xDF2A then
+local _0x5886 = _0x6DF1[plr]
+if not _0x5886 or not _0x5886.Highlight or not _0x5886.Highlight.Parent then
+local _0x7E4D = Instance.new(string.char(72,105,103,104,108,105,103,104,116))
+_0x7E4D.FillTransparency = 0.72
+_0x7E4D.OutlineColor = Color3.fromRGB(255, 255, 255)
+_0x7E4D.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+_0x7E4D.Parent = _0xEC56
+local _0x5D80 = Instance.new(string.char(66,105,108,108,98,111,97,114,100,71,117,105))
+_0x5D80.Adornee = _0xF066
+_0x5D80.Size = UDim2.new(0, 160, 0, 42)
+_0x5D80.StudsOffset = Vector3.new(0, 2.6, 0)
+_0x5D80.AlwaysOnTop = true
+_0x5D80.Parent = _0xEC56
+local _0xF4F0 = Instance.new(string.char(84,101,120,116,76,97,98,101,108))
+_0xF4F0.Size = UDim2.new(1, 0, 0, 22)
+_0xF4F0.BackgroundTransparency = 1
+_0xF4F0.TextColor3 = Color3.fromRGB(255, 255, 255)
+_0xF4F0.TextStrokeTransparency = 0.3
+_0xF4F0.Font = Enum.Font.GothamBold
+_0xF4F0.TextSize = 11
+_0xF4F0.Parent = _0x5D80
+local _0xC7AD = Instance.new(string.char(70,114,97,109,101))
+_0xC7AD.Size = UDim2.new(0.7, 0, 0, 5)
+_0xC7AD.Position = UDim2.new(0.15, 0, 0, 24)
+_0xC7AD.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
+_0xC7AD.BorderSizePixel = 0
+_0xC7AD.Parent = _0x5D80
+_0x575A(_0xC7AD, 999, 0, nil, nil, false)
+local _0x4123 = Instance.new(string.char(70,114,97,109,101))
+_0x4123.Size = UDim2.new(1, 0, 1, 0)
+_0x4123.BackgroundColor3 = Color3.fromRGB(52, 211, 153)
+_0x4123.BorderSizePixel = 0
+_0x4123.Parent = _0xC7AD
+_0x575A(_0x4123, 999, 0, nil, nil, false)
+local _0xEF25 = Instance.new(string.char(70,114,97,109,101))
+_0xEF25.BackgroundTransparency = 1
+_0xEF25.BorderSizePixel = 0
+_0xEF25.Visible = false
+_0xEF25.ZIndex = 40
+_0xEF25.Parent = _0x0401
+local _0x083E = Instance.new(string.char(85,73,83,116,114,111,107,101))
+_0x083E.Thickness = 1.8
+_0x083E.Color = Color3.fromRGB(168, 85, 247)
+_0x083E.Parent = _0xEF25
+local _0xF06A = Instance.new(string.char(70,114,97,109,101))
+_0xF06A.BorderSizePixel = 0
+_0xF06A.BackgroundColor3 = Color3.fromRGB(168, 85, 247)
+_0xF06A.Visible = false
+_0xF06A.ZIndex = 35
+_0xF06A.Parent = _0x0401
+_0x5886 = {
+Highlight = _0x7E4D, Billboard = _0x5D80, Label = _0xF4F0,
+HpFill = _0x4123, _0x2D2B = _0xEF25, BoxStroke = _0x083E, Line = _0xF06A
+}
+_0x6DF1[plr] = _0x5886
+end
+local _0x7E6B = (_0x1DE9.SelectedTargetModel == _0xEC56) or (_0x1DE9.Aimlock and _0x3838 == _0xEC56)
+local _0x7131 = _0x7E6B and Color3.fromRGB(250, 204, 21) or Color3.fromRGB(168, 85, 247)
+local _0x4821 = _0x8058 and math.floor((_0x2F86.Position - _0x8058.Position).Magnitude) or 0
+local _0xFC28 = math.clamp(_0xDF2A.Health / math.max(_0xDF2A.MaxHealth, 1), 0, 1)
+_0x5886.Label.Text = string.format(string.char(37,115,32,91,37,100,109,93,32,40,37,100,32,72,80,41), plr.DisplayName, _0x4821, math.floor(_0xDF2A.Health))
+_0x5886.HpFill.Size = UDim2.new(_0xFC28, 0, 1, 0)
+_0x5886.HpFill.BackgroundColor3 = Color3.fromHSV(_0xFC28 * 0.33, 0.9, 1)
+_0x5886.Highlight.FillColor = _0x7131
+local _0xB236, _0x05A4 = _0x5123:WorldToViewportPoint(_0x2F86.Position + Vector3.new(0, 3.0, 0))
+local _0x560B, _0xE4BD = _0x5123:WorldToViewportPoint(_0x2F86.Position - Vector3.new(0, 3.3, 0))
+local _0x6732, _0xD272 = _0x5123:WorldToViewportPoint(_0x2F86.Position)
+if (_0x05A4 or _0xE4BD or _0xD272) and _0x6732.Z > 0 then
+local _0x1C31 = math.clamp(math.abs(_0x560B.Y - _0xB236.Y), 16, 400)
+local _0x23E3 = _0x1C31 * 0.58
+local _0x988D = (_0xB236.X + _0x560B.X) * 0.5
+local _0xAF35 = (_0xB236.Y + _0x560B.Y) * 0.5
+_0x5886.Box.Visible = _0x1DE9.ESPBox
+if _0x1DE9.ESPBox then
+_0x5886.Box.Size = UDim2.new(0, _0x23E3, 0, _0x1C31)
+_0x5886.Box.Position = UDim2.new(0, _0x988D - (_0x23E3 * 0.5), 0, _0xAF35 - (_0x1C31 * 0.5))
+_0x5886.BoxStroke.Color = _0x7131
+end
+if _0x1DE9.ESPLine then
+_0x32CB(_0x5886.Line, _0x0AEA, Vector2.new(_0x560B.X, _0x560B.Y), 1.8, _0x7131)
+else
+_0x5886.Line.Visible = false
+end
+else
+_0x5886.Box.Visible = false
+_0x5886.Line.Visible = false
+end
+elseif _0x6DF1[plr] then
+_0x6DF1[plr].Box.Visible = false
+_0x6DF1[plr].Line.Visible = false
+end
+elseif _0x6DF1[plr] then
+_0x6DF1[plr].Box.Visible = false
+_0x6DF1[plr].Line.Visible = false
+end
+end
+end
+end)
+end)
